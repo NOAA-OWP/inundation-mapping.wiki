@@ -38,7 +38,7 @@ This section lists some, but not all, of the known issues and opportunities for 
 This issue is being addressed by another NWC project (Disaster Supplemental), which seeks to use a Generalized Mainstem Solution (GMS). GMS is similar to the multi-extent configuration used in Cahaba, but with added complexity. This project is a fork of the Cahaba repository and is named [fim_4](https://github.com/NOAA-OWP/fim_4).
 
 ### Synthetic Rating Curves (SRCs)
-SRCs are used to interpolate a stage from a discharge value. There are known shortcomings associated with the 10m HAND-derived SRCs, including a tendency to overpredict stage at low flows. There are ongoing efforts within Cahaba to try to represent bathymetry in the SRC.
+SRCs are used to interpolate a stage from a discharge value. There are known shortcomings associated with the 10m HAND-derived SRCs, including a tendency to overpredict stage at low flows. To combat this issue, there is an ongoing effort within Cahaba to estimate and represent bathymetry in the SRCs.
 
 ### LiDAR Testing
 Future Cahaba work seeks to experiment with HAND production using LiDAR, where available.
