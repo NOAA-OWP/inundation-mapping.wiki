@@ -3,7 +3,7 @@ Cahaba is a growing software repository with the goal to generate Height Above N
 
 The Cahaba development project began in early 2020, emphasizing a shift in the HAND dataset production software to use open-source tools and associated software. Core Cahaba development occurs within the NOAA National Water Center, but all are welcome to collaborate. Cahaba is maintained by a small team of hydrologists, geographers, and software engineers.
 
-# What is the status of Cahaba?
+# Cahaba Quick Facts
 ### Processing Resolution
 Cahaba is currently configured to perform processing at a spatial resolution of 10m. The long-term plan includes a higher-resolution (LiDAR) configuration.
 
