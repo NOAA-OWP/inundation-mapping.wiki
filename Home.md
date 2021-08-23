@@ -7,16 +7,16 @@ Core Cahaba development occurs within the NOAA National Water Center, but all ar
 ### Processing Resolution
 Cahaba is currently configured to perform processing at a spatial resolution of 10m. The long-term plan includes a higher-resolution (LiDAR) configuration.
 
-### Processing Extent
-While it is possible to produce HAND data for varying HUC sizes (e.g. HUC4, HUC6, etc.), the Cahaba project performs its processing at the HUC8 scale. All posted Cahaba outputs and model evaluation metrics are generated at the HUC8 scale.
-
-### Accuracy
-Generally, the Cahaba HAND is a "high-flow" model, meaning it performs better at higher flows (CSI ~0.65) than at lower flows (CSI ~0.46). A main reason for this behavior is thought to be a consequence of the base 10m DEM's lack of represented bathymetry.
-
-The Cahaba team has developed automated evaluation software to measure FIM performance in multiple flow scenarios. This software is used to ensure that enhancements and bug fixes improve skill broadly across our national testing domain, and to protect against regressions.
+### Processing Units
+While it is possible to produce HAND data for varying HUC sizes (e.g. HUC4, HUC6, etc.), the Cahaba project performs its processing at the HUC8 scale. All posted Cahaba outputs and model evaluation metrics are generated at the HUC8 scale. HAND and SRC outputs are in meters.
 
 ### Extent Configurations
 Cahaba supports a "full-resolution" (FR) and "main-stem" (MS) configurations. The FR configuration mostly aligns by the National Water Model stream network. The MS configuration mostly aligns with the National Water Model stream segments downstream of official Advanced Hydrologic Prediction Service (AHPS) sites.
 
 The development of multiple configurations is a workaround for a well-documented issue observed in a FR-only HAND grid, where generated FIMs tend to underpredict inundation in main-stem rivers. This specific type of underprediction results from FIM restriction at HAND catchment boundaries.
+
+### Accuracy
+Generally, the Cahaba HAND is a "high-flow" model, meaning it performs better at higher flows (CSI ~0.65) than at lower flows (CSI ~0.46). A main reason for this behavior is thought to be a consequence of the base 10m DEM's lack of represented bathymetry.
+
+The Cahaba team has developed automated evaluation software to measure FIM performance in multiple flow scenarios. This software is used to ensure that enhancements and bug fixes improve skill broadly across our national testing domain, and to protect against regressions.
 
