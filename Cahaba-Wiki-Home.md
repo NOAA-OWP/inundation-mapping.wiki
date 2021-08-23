@@ -20,7 +20,7 @@ Cahaba supports a "full-resolution" (FR) and "main-stem" (MS) configurations. Th
 The development of multiple configurations is a workaround for a well-documented issue observed in a FR-only HAND grid, where generated FIMs tend to underpredict inundation in main-stem rivers. This specific type of underprediction results from FIM restriction at HAND catchment boundaries.
 
 ### Accuracy
-Generally, the Cahaba HAND is a "high-flow" model, meaning it performs better at higher flows (CSI ~0.65) than at lower flows (CSI ~0.46). A main reason for this behavior is thought to be a consequence of the base 10m DEM's lack of represented bathymetry.
+Generally, the Cahaba HAND is a "high-flow" model, meaning it performs better at higher flows (CSI ~0.65) than at lower flows (CSI ~0.46). A main reason for this behavior is thought to result from the 10m DEM's lack of represented bathymetry.
 
 The Cahaba team has developed automated evaluation software to measure FIM performance in multiple flow scenarios. This software is used to ensure that enhancements and bug fixes improve skill broadly across our national testing domain, and to protect against regressions.
 
