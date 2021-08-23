@@ -13,7 +13,7 @@ Cahaba is currently configured to perform processing at a spatial resolution of 
 While it is possible to produce HAND data for varying HUC sizes (e.g. HUC4, HUC6, etc.), the Cahaba project performs its processing at the HUC8 scale. All posted Cahaba outputs and model evaluation metrics are generated at the HUC8 scale. HAND and SRC outputs are in meters.
 
 ### Extent Configurations
-Cahaba supports a "full-resolution" (FR) and "main-stem" (MS) configurations. The FR configuration mostly aligns by the National Water Model stream network. The MS configuration mostly aligns with the National Water Model stream segments downstream of official Advanced Hydrologic Prediction Service (AHPS) sites.
+Cahaba supports a "full-resolution" (FR) and "main-stem" (MS) configurations. The FR configuration mostly aligns with the National Water Model stream network. The MS configuration mostly aligns with the National Water Model stream segments downstream of official Advanced Hydrologic Prediction Service (AHPS) sites.
 
 The development of multiple configurations is a workaround for a well-documented issue observed in a FR-only HAND grid, where generated FIMs tend to underpredict inundation in main-stem rivers. This specific type of underprediction results from FIM restriction at HAND catchment boundaries.
 
