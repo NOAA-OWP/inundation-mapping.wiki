@@ -1,5 +1,5 @@
 # What is Cahaba?
-Cahaba is a growing software repository designed generate Height Above Nearest Drainage (HAND) grids and synthetic rating curves (SRCs) for use in flood inundation mapping (FIM). Cahaba techniques use and build upon established hydrologic conditioning principles (refer to credits section in [README](https://github.com/NOAA-OWP/cahaba/blob/dev/README.md)). 
+Cahaba is a growing software repository designed to generate Height Above Nearest Drainage (HAND) grids and synthetic rating curves (SRCs) for use in flood inundation mapping (FIM). Cahaba techniques use and build upon established hydrologic conditioning principles (refer to credits section in [README](https://github.com/NOAA-OWP/cahaba/blob/dev/README.md)). 
 
 The Cahaba development project began in early 2020, emphasizing a shift in the HAND dataset production software to use open-source tools and associated software. Core Cahaba development occurs within the NOAA National Water Center, but all are welcome to collaborate. Cahaba is maintained by a small team of hydrologists, geographers, and software engineers.
 
@@ -20,7 +20,7 @@ Cahaba supports a "full-resolution" (FR) and "main-stem" (MS) configurations. Th
 The development of multiple configurations is a workaround for a well-documented issue observed in a FR-only HAND grid, where generated FIMs tend to underpredict inundation in main-stem rivers. This specific type of underprediction results from FIM restriction at HAND catchment boundaries.
 
 ### Accuracy
-Generally, the Cahaba HAND is a "high-flow" model, meaning it performs better at higher flows (CSI ~0.65) than at lower flows (CSI ~0.46). A main reason for this behavior is thought to result from the 10m DEM's lack of represented bathymetry.
+Generally, the Cahaba HAND is a "high-flow" model, meaning it performs better at higher flows (CSI ~0.65) than at lower flows (CSI ~0.46). Two primary reasons for this behavior are 1) the lack of represented bathymetry in the 10m DEM (HAND underestimates in-channel conveyance area) and 2) the Manning’s roughness values in the Cahaba HAND model have been predominantly optimized for model skill at high magnitude flood conditions (i.e. 100yr+ flows).
 
 The Cahaba team has developed automated evaluation software to measure FIM performance in multiple flow scenarios. This software is used to ensure that enhancements and bug fixes improve skill broadly across our national testing domain, and to protect against regressions.
 
@@ -40,7 +40,7 @@ This section lists some, but not all, of the known issues and opportunities for 
 This issue is being addressed by another NWC project (Disaster Supplemental), which seeks to use a Generalized Mainstem Solution (GMS). GMS is similar to the multi-extent configuration used in Cahaba, but with added complexity. This project is a fork of the Cahaba repository and is named [fim_4](https://github.com/NOAA-OWP/fim_4).
 
 ### Synthetic Rating Curves (SRCs)
-SRCs are used to interpolate a stage from a discharge value. There are known shortcomings associated with the 10m HAND-derived SRCs, including a tendency to overpredict stage at low flows. To combat this issue, there is an ongoing effort within Cahaba to estimate and represent bathymetry in the SRCs.
+SRCs are used to interpolate a stage from a discharge value. There are several known shortcomings associated with the 10m HAND-derived SRCs, including a tendency to overpredict stage at low flows. To combat this issue, there is an ongoing effort within Cahaba to estimate and represent bathymetry in the SRCs.
 
 ### LiDAR Testing
 Future Cahaba work seeks to experiment with HAND production using LiDAR, where available.
