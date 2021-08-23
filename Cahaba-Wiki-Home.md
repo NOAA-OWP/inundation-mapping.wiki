@@ -1,5 +1,5 @@
 # What is Cahaba?
-Cahaba is a growing software repository with the goal to generate Height Above Nearest Drainage (HAND) grids and synthetic rating curves (SRCs) for use in flood inundation mapping (FIM). Cahaba techniques use and build upon established hydrologic conditioning principles (refer to credits section in [README](https://github.com/NOAA-OWP/cahaba/blob/dev/README.md)). 
+Cahaba is a growing software repository with the objective to generate Height Above Nearest Drainage (HAND) grids and synthetic rating curves (SRCs) for use in flood inundation mapping (FIM). Cahaba techniques use and build upon established hydrologic conditioning principles (refer to credits section in [README](https://github.com/NOAA-OWP/cahaba/blob/dev/README.md)). 
 
 The Cahaba development project began in early 2020, emphasizing a shift in the HAND dataset production software to use open-source tools and associated software. Core Cahaba development occurs within the NOAA National Water Center, but all are welcome to collaborate. Cahaba is maintained by a small team of hydrologists, geographers, and software engineers.
 
