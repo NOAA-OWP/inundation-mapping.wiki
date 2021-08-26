@@ -36,7 +36,7 @@ Please refer to the Cahaba [README](https://github.com/NOAA-OWP/cahaba/blob/dev/
 
 This section lists some, but not all, of the known issues and opportunities for HAND improvement.
 
-### Inability to Overtop Catchment Boundaries
+### Inability of HAND-Derived FIMs to Overtop Catchment Boundaries
 This issue is being addressed by another NWC project (Disaster Supplemental), which seeks to use a Generalized Mainstem Solution (GMS). GMS is similar to the multi-extent configuration used in Cahaba, but with added complexity. This project is a fork of the Cahaba repository and is named [fim_4](https://github.com/NOAA-OWP/fim_4).
 
 ### Synthetic Rating Curves (SRCs)
