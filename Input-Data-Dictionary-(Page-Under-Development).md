@@ -59,10 +59,10 @@ Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, w
 
 **Files:**
 Files: Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, where XX represents the HUC.
-* `huc2_levee_lines/nld_preprocessed_XX.gpkg`: Geopackage containing HUC2 levee polylines (centerlines + floodwalls + closure structures)
-* `/huc2_levee_poly/nld_poly_preprocessed_XX.gpkg`: Geopackage containing HUC2 levee protected area polygons
+* `huc2_levee_lines/nld_preprocessed_XX.gpkg`: Geopackages containing HUC2 levee polylines (centerlines + floodwalls + closure structures)
+* `/huc2_levee_poly/nld_poly_preprocessed_XX.gpkg`: Geopackages containing HUC2 levee protected area polygons
 
-[**Source**](https://levees.sec.usace.army.mil/)
+[**Data Source**](https://levees.sec.usace.army.mil/)
 
 ## United States Geological Survey Coordinate Reference System Information
 **Location:** `/inputs/usgs.wkt`
