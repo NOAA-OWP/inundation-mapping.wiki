@@ -38,7 +38,7 @@ Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, w
 * `HRNHDPlusRasters1234/elev_cm.tif`: An elevation geotiff. Units are centimeters.
 * `HRNHDPlusRasters1234/elev_m.tif`: An elevation geotiff. Units are meters.
 
-[**Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)
+[**Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)
 
 ## Aggregated National Hydrologic Dataset Plus High Resolution (NHDPlus High-Res) Vectors
 **Location:**
