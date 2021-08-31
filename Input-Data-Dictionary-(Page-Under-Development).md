@@ -55,8 +55,11 @@ Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, w
 
 ## National Levee Database (NLD) Vectors
 **Location:**
+`/inputs/nld_vectors/`
 
 **Files:**
+* `huc2_levee_lines/nld_preprocessed_XX.gpkg`: Contains HUC2 files (01-22) with qa/qc levee polylines (centerlines + floodwalls + closure structure)
+* `/huc2_levee_poly/nld_poly_preprocessed_XX.gpkg`: Contains HUC2 files (01-22) with qa/qc levee protected area polygons
 
 ## United States Geological Survey Coordinate Reference System Information
 **Location:** `/inputs/usgs.wkt`
