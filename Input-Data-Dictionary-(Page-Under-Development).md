@@ -77,7 +77,7 @@ This dependency will likely go away.
 * `included_huc8.list`: A list of HUC8s allowed for processing in the full-resolution (FR) configuration.
 
 ## Watershed Boundary Dataset (WBD)
-**Location:**: `/inputs/wbd/`
+**Location:** `/inputs/wbd/`
 
 **Files:**
 * `nwm_wbd4.csv`:
