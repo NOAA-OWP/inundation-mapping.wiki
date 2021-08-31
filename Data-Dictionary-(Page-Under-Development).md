@@ -48,6 +48,46 @@ Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, w
 * `agg_nhd_stream_adj.gpkg`:
 
 
+## United States Geological Survey (USGS) Gages
+**Location:**
+
+**Files:**
+
+## National Levee Database (NLD) Vectors
+**Location:**
+
+**Files:**
+
+## United States Geological Survey Coordinate Reference System Information
+**Location:** `/inputs/usgs.wkt`
+
+## Hydrologic Unit Code (HUC) Lists
+This dependency will likely go away.
+
+**Location:** `/inputs/huc_lists`
+
+**Files:**
+* `included_huc4.list`: A list of HUC4s allowed for processing.
+* `included_huc6_ms.list`: A list of HUC6s allowed for processing in the mainstem (MS) configuration.
+* `included_huc6.list`: A list of HUC6s allowed for processing in the full-resolution (FR) configuration.
+* `included_huc8_ms.list`: A list of HUC8s allowed for processing in the mainstem (MS) configuration.
+* `included_huc8.list`: A list of HUC8s allowed for processing in the full-resolution (FR) configuration.
+
+## Watershed Boundary Dataset (WBD)
+**Location:**`: `/inputs/wbd/`
+
+**Files:**
+* nwm_wbd4.csv`:
+* nwm_wbd6.csv`:
+* nwm_wbd8.csv`:
+* `WBD_National_GDB.gpkg`:
+
+
+
+
+
+
+
 
 
 
