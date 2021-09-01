@@ -1,4 +1,4 @@
-This page contains descriptions of the necessary Cahaba input data and final output data.
+This page contains descriptions of the Cahaba input data.
 
 
 ## National Water Model (NWM) Hydrofabric
