@@ -44,7 +44,7 @@ Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, w
 * `HRNHDPlusRastersXXXX/elev_cm.tif`: An elevation geotiff. Units are centimeters.
 * `HRNHDPlusRastersXXXX/elev_m.tif`: An elevation geotiff. Units are meters.
 
-[**Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)
+[**Original Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)
 
 ***
 
@@ -74,7 +74,7 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 * `huc2_levee_lines/nld_preprocessed_XX.gpkg`: Geopackages containing HUC2 levee polylines (centerlines + floodwalls + closure structures)
 * `/huc2_levee_poly/nld_poly_preprocessed_XX.gpkg`: Geopackages containing HUC2 levee protected area polygons
 
-[**Data Source**](https://levees.sec.usace.army.mil/)
+[**Original Data Source**](https://levees.sec.usace.army.mil/)
 
 ***
 
@@ -106,6 +106,6 @@ This dependency will likely go away.
 * `nwm_wbd8.csv`:
 * `WBD_National_GDB.gpkg`:
 
-[**Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/watershed-boundary-dataset?qt-science_support_page_related_con=4#qt-science_support_page_related_con)
+[**Original Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/watershed-boundary-dataset?qt-science_support_page_related_con=4#qt-science_support_page_related_con)
 
 
