@@ -50,9 +50,9 @@ Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, w
 **Location:**
 
 **Files:**
-* `usgs_gages.gpkg`
-* `usgs_rating_curves.csv`
-* `catfim_flows_cms.csv`
+* `usgs_gages.gpkg`: Geopackage with active USGS gages.
+* `usgs_rating_curves.csv`: Rating curve data for active USGS gages. This layer is not used in FIM generation.
+* `catfim_flows_cms.csv`: Streamflows at categorical FIM thresholds for each NWM v2.1 segment. This layer is not used in FIM generation.
 ***
 
 ## National Levee Database (NLD) Vectors
