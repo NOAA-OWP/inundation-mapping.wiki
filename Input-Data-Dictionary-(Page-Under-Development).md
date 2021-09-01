@@ -40,9 +40,9 @@ This page contains descriptions of the necessary Cahaba input data and final out
 `/inputs/nhdplus_rasters/`
 
 **Files:**
-Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, where `1234` represents the HUC.
-* `HRNHDPlusRasters1234/elev_cm.tif`: An elevation geotiff. Units are centimeters.
-* `HRNHDPlusRasters1234/elev_m.tif`: An elevation geotiff. Units are meters.
+Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, where `XXXX` represents the HUC.
+* `HRNHDPlusRastersXXXX/elev_cm.tif`: An elevation geotiff. Units are centimeters.
+* `HRNHDPlusRastersXXXX/elev_m.tif`: An elevation geotiff. Units are meters.
 
 [**Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)
 
