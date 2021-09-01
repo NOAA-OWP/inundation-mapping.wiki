@@ -29,7 +29,7 @@ This page contains descriptions of the necessary Cahaba input data and final out
 
 **Files:**
 Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, where `XXXX` represents the HUC.
-* `HRNHDPlusRastersXXXX/elev_m.tif`: An elevation geotiff. Original NHDPlus HR elevation raster are projected to `USA_Contiguous_Albers_Equal_Area_Conic_USGS_version` and elevation is converted to meters.
+* `HRNHDPlusRastersXXXX/elev_m.tif`: An elevation geotiff. Original NHDPlus HR elevation rasters are projected to `USA_Contiguous_Albers_Equal_Area_Conic_USGS_version` and elevation is converted to meters.
 
 [**Original Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)
 
