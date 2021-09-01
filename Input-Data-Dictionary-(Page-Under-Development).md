@@ -7,16 +7,10 @@ This page contains descriptions of the necessary Cahaba input data and final out
 `/inputs/nwm_hydrofabric/`
 
 **Files:**
-* `nwm_catchments.gpkg`: National Water Model 2.1 flowlines, converted to geopackage, with (Brian).
-* `nwm_flows.gpkg`: National Water Model 2.1 flowlines, converted to geopackage, with added attribute `(Brian)` to define mainstem segments.
-* `nwm_huc4_intersections.gpkg`:
-* `nwm_flows_original.gpkg`:
+* `nwm_catchments.gpkg`: NWM v2.1 catchments, converted to geopackage, with added attribute `mainstem` to define mainstem catchments.
+* `nwm_flows.gpkg`: NWM v2.1 flowlines, converted to geopackage, with added attribute `mainstem` to define mainstem segments.
 * `nwm_lakes_fix_geom.gpkg`:
-* `nwm_flows_ms_wrds.gpkg`:
-* `nwm_headwaters.gpkg`:
-* `nwm_catchments_original.gpkg`:
-* `nwm_lakes.gpkg`:
-
+* `nwm_lakes.gpkg`: NWM v2.1 lakes, converted to geopackage.
 
 ***
 
@@ -25,33 +19,29 @@ This page contains descriptions of the necessary Cahaba input data and final out
 `/inputs/ahps_sites/`
 
 **Files:**
-* `evaluated_ahps_sites.csv`:
-* `ms_segs.csv`:
-* `nws_lid_gpkg_edits.txt`:
-* `nws_lid.gpkg`:
+* `nws_lid.gpkg`: National Weather Service (NWS) LID sites used for Route and Replace modeling, retrieved from the WRDS API.
 
 ***
 
-## National Hydrologic Dataset Plus High Resolution (NHDPlus High-Res) Elevation Rasters
+## National Hydrologic Dataset Plus High Resolution (NHDPlus HR) Elevation Rasters
 **Location:**
 `/inputs/nhdplus_rasters/`
 
 **Files:**
 Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, where `XXXX` represents the HUC.
-* `HRNHDPlusRastersXXXX/elev_cm.tif`: An elevation geotiff. Units are centimeters.
-* `HRNHDPlusRastersXXXX/elev_m.tif`: An elevation geotiff. Units are meters.
+* `HRNHDPlusRastersXXXX/elev_m.tif`: An elevation geotiff. Original NHDPlus HR elevation raster are projected to `USA_Contiguous_Albers_Equal_Area_Conic_USGS_version` and elevation is converted to meters.
 
 [**Original Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)
 
 ***
 
-## Aggregated National Hydrologic Dataset Plus High Resolution (NHDPlus High-Res) Vectors
+## Aggregated National Hydrologic Dataset Plus High Resolution (NHDPlus HR) Vectors
 **Location:**
 `/inputs/nhdplus_vectors_aggregate/`
 
 **Files:**
-* `agg_nhd_headwaters_adj.gpkg`:
-* `agg_nhd_stream_adj.gpkg`:
+* `agg_nhd_headwaters_adj.gpkg`: Geopackage containing headwater NWS LID (mainstem) sites, HUC intersections, and NWM v2.1 headwater points.
+* `agg_nhd_stream_adj.gpkg`: Geopackage containing NHDPlus HR streams subset to medium resolution. Headwater stream segments are split at NWM v2.1 headwater points.
 
 ***
 
@@ -101,7 +91,7 @@ This dependency will likely go away.
 * `nwm_wbd4.csv`:
 * `nwm_wbd6.csv`:
 * `nwm_wbd8.csv`:
-* `WBD_National_GDB.gpkg`:
+* `WBD_National_GDB.gpkg`: National Watershed Boundary Dataset converted to geopackage.
 
 [**Original Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/watershed-boundary-dataset?qt-science_support_page_related_con=4#qt-science_support_page_related_con)
 
