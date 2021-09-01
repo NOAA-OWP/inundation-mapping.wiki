@@ -9,8 +9,8 @@ This page contains descriptions of the necessary Cahaba input data and final out
 **Files:**
 * `nwm_catchments.gpkg`: NWM v2.1 catchments, converted to geopackage, with added attribute `mainstem` to define mainstem catchments.
 * `nwm_flows.gpkg`: NWM v2.1 flowlines, converted to geopackage, with added attribute `mainstem` to define mainstem segments.
-* `nwm_lakes_fix_geom.gpkg`:
 * `nwm_lakes.gpkg`: NWM v2.1 lakes, converted to geopackage.
+* `nwm_lakes_fix_geom.gpkg`: NWM v2.1 lakes, converted to geopackage with edits (Brad). This layer is not used in FIM generation.
 
 ***
 
@@ -19,7 +19,7 @@ This page contains descriptions of the necessary Cahaba input data and final out
 `/inputs/ahps_sites/`
 
 **Files:**
-* `nws_lid.gpkg`: National Weather Service (NWS) LID sites used for Route and Replace modeling, retrieved from the WRDS API.
+* `nws_lid.gpkg`: National Weather Service (NWS) LID sites used for Route and Replace modeling, retrieved from the WRDS API. This layer is not used in FIM generation.
 
 ***
 
@@ -43,13 +43,16 @@ Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, w
 * `agg_nhd_headwaters_adj.gpkg`: Geopackage containing headwater NWS LID (mainstem) sites, HUC intersections, and NWM v2.1 headwater points.
 * `agg_nhd_stream_adj.gpkg`: Geopackage containing NHDPlus HR streams subset to medium resolution. Headwater stream segments are split at NWM v2.1 headwater points.
 
+[**Original Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)
 ***
 
 ## United States Geological Survey (USGS) Gages
 **Location:**
 
 **Files:**
-
+* `usgs_gages.gpkg`
+* `usgs_rating_curves.csv`
+* `catfim_flows_cms.csv`
 ***
 
 ## National Levee Database (NLD) Vectors
@@ -71,7 +74,6 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 ***
 
 ## Hydrologic Unit Code (HUC) Lists
-This dependency will likely go away.
 
 **Location:** `/inputs/huc_lists`
 
@@ -88,11 +90,39 @@ This dependency will likely go away.
 **Location:** `/inputs/wbd/`
 
 **Files:**
-* `nwm_wbd4.csv`:
-* `nwm_wbd6.csv`:
-* `nwm_wbd8.csv`:
 * `WBD_National_GDB.gpkg`: National Watershed Boundary Dataset converted to geopackage.
 
 [**Original Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/watershed-boundary-dataset?qt-science_support_page_related_con=4#qt-science_support_page_related_con)
+
+## Ocean and Great Lakes Masking layers
+
+**Location:**
+`/inputs/landsea/`
+
+**Files:**
+* `water_polygons_us.gpkg`: Geopackage containing polygon boundaries for oceans and seas.
+[**Original Data Source**](https://osmdata.openstreetmap.de/data/water-polygons.html)
+* `gl_water_polygons.gpkg`: Geopackage containing polygon boundaries for the Great Lakes.
+[**Original Data Source**](https://www.glahf.org/data/)
+
+## USGS Rating Curves
+
+**Location:**
+`/inputs/usgs_gages/`
+
+**Files:**
+* `usgs_gages.gpkg`:
+* `usgs_rating_curves.csv`: 
+* `catfim_flows_cms.csv`: 
+
+## Bathymetry
+
+**Location:**
+`/inputs/bathymetry/`
+
+**Files:**
+* `nwm_route_link_geom_BED.csv`: 
+* `nwm_flows_bankfull_join.gpkg`:
+* `BANKFULL_CONUS.txt`:
 
 
