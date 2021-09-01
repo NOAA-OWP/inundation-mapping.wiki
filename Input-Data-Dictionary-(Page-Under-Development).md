@@ -106,5 +106,6 @@ This dependency will likely go away.
 * `nwm_wbd8.csv`:
 * `WBD_National_GDB.gpkg`:
 
+[**Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/watershed-boundary-dataset?qt-science_support_page_related_con=4#qt-science_support_page_related_con)
 
 
