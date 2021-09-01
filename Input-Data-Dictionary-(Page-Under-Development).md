@@ -105,16 +105,6 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 * `gl_water_polygons.gpkg`: Geopackage containing polygon boundaries for the Great Lakes.
 [**Original Data Source**](https://www.glahf.org/data/)
 
-## USGS Rating Curves
-
-**Location:**
-`/inputs/usgs_gages/`
-
-**Files:**
-* `usgs_gages.gpkg`:
-* `usgs_rating_curves.csv`: 
-* `catfim_flows_cms.csv`: 
-
 ## Bathymetry
 
 **Location:**
