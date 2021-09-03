@@ -10,7 +10,7 @@ This page contains descriptions of the Cahaba input data.
 * `nwm_catchments.gpkg`: NWM v2.1 catchments, converted to geopackage, with added attribute `mainstem` to define mainstem catchments.
 * `nwm_flows.gpkg`: NWM v2.1 flowlines, converted to geopackage, with added attribute `mainstem` to define mainstem segments.
 * `nwm_lakes.gpkg`: NWM v2.1 lakes, converted to geopackage.
-* `nwm_lakes_fix_geom.gpkg`: NWM v2.1 lakes, converted to geopackage with edits (Brad). This layer is not used in FIM generation.
+* `nwm_lakes_fix_geom.gpkg`: NWM v2.1 lakes, converted to geopackage with edits. This layer is not used in FIM generation.
 
 ***
 
