@@ -1,7 +1,6 @@
 This page contains descriptions of the Cahaba input data. This page will be updated over time as the Cahaba codebase evolves.
 
-Not all of these files are necessary for the `fim_run.sh` process.
-
+**Note:** Not all of these files are necessary for the `fim_run.sh` process.
 
 ## National Water Model (NWM) Hydrofabric
 
@@ -14,6 +13,7 @@ Not all of these files are necessary for the `fim_run.sh` process.
 * `nwm_lakes.gpkg`: NWM v2.1 lakes, converted to geopackage.
 * `nwm_lakes_fix_geom.gpkg`: NWM v2.1 lakes, converted to geopackage with edits. This layer is not used in FIM generation.
 
+***
 
 ## Advanced Hydrologic Prediction Service (AHPS) Sites
 **Location:**
@@ -22,7 +22,10 @@ Not all of these files are necessary for the `fim_run.sh` process.
 **Files:**
 * `nws_lid.gpkg`: National Weather Service (NWS) LID sites used for mainstem modeling, retrieved from the WRDS Location Database*. This layer is not used in FIM generation.
 
-***The WRDS Location Database is accessible only within the NWC network, but the `nws_lid.gpkg` file has been made available for general use.**
+*The WRDS Location Database is accessible only within the NWC network, but the `nws_lid.gpkg` file has been made available for general use.
+
+
+***
 
 
 ## National Hydrologic Dataset Plus High Resolution (NHDPlus HR) Elevation Rasters
@@ -35,6 +38,7 @@ Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, w
 
 [**Original Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)
 
+***
 
 ## Aggregated National Hydrologic Dataset Plus High Resolution (NHDPlus HR) Vectors
 **Location:**
@@ -46,6 +50,10 @@ Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, w
 
 [**Original Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)
 
+
+***
+
+
 ## United States Geological Survey (USGS) Gages
 **Location:**
 
@@ -53,6 +61,10 @@ Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, w
 * `usgs_gages.gpkg`: Geopackage with active USGS gages.
 * `usgs_rating_curves.csv`: Rating curve data for active USGS gages. This layer is not used in FIM generation.
 * `catfim_flows_cms.csv`: Streamflows at categorical FIM thresholds for each NWM v2.1 segment. This layer is not used in FIM generation.
+
+
+***
+
 
 ## National Levee Database (NLD) Vectors
 **Location:**
@@ -66,9 +78,15 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 [**Original Data Source**](https://levees.sec.usace.army.mil/)
 
 
+
+***
+
+
 ## United States Geological Survey Coordinate Reference System Information
 **Location:** `/inputs/usgs.wkt`
 
+
+***
 
 ## Hydrologic Unit Code (HUC) Lists
 
@@ -82,6 +100,9 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 * `included_huc8.list`: A list of HUC8s allowed for processing in the full-resolution (FR) configuration.
 
 
+***
+
+
 ## Watershed Boundary Dataset (WBD)
 **Location:** `/inputs/wbd/`
 
@@ -89,6 +110,9 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 * `WBD_National_GDB.gpkg`: National Watershed Boundary Dataset converted to geopackage.
 
 [**Original Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/watershed-boundary-dataset?qt-science_support_page_related_con=4#qt-science_support_page_related_con)
+
+
+***
 
 ## Ocean and Great Lakes Masking layers
 
@@ -101,6 +125,9 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 * `gl_water_polygons.gpkg`: Geopackage containing polygon boundaries for the Great Lakes.
 [**Original Data Source**](https://www.glahf.org/data/)
 
+
+***
+
 ## Bathymetry
 
 **Location:**
@@ -110,5 +137,3 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 * `nwm_route_link_geom_BED.csv`: 
 * `nwm_flows_bankfull_join.gpkg`:
 * `BANKFULL_CONUS.txt`:
-
-
