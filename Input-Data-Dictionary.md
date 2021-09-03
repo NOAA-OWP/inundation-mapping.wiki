@@ -22,7 +22,7 @@ Not all of these files are necessary for the `fim_run.sh` process.
 **Files:**
 * `nws_lid.gpkg`: National Weather Service (NWS) LID sites used for mainstem modeling, retrieved from the WRDS Location Database*. This layer is not used in FIM generation.
 
-##### *The WRDS Location Database is accessible only within the NWC network, but the `nws_lid.gpkg` file has been made available for general use.
+***The WRDS Location Database is accessible only within the NWC network, but the `nws_lid.gpkg` file has been made available for general use.**
 
 
 ## National Hydrologic Dataset Plus High Resolution (NHDPlus HR) Elevation Rasters
