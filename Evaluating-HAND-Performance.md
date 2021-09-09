@@ -31,7 +31,7 @@ FEMA BLE studies use automated methods to develop HEC-RAS hydraulic models that 
 For this analysis, FIM evaluation involved comparison against FEMA depth grids (100-year and 500-year) and associated flows for BLE studies throughout Texas, Oklahoma, Arkansas, and New Mexico using the same discharge values with both approaches.
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132696781-40b65c84-8e5f-4950-b914-a4a6900efa4f.png width="750">
+    <img src=https://user-images.githubusercontent.com/69594899/132696781-40b65c84-8e5f-4950-b914-a4a6900efa4f.png width="650">
 </p>
 
 <p align="center">
@@ -45,7 +45,7 @@ Results from high quality flood studies  performed on small river segments, typi
 Generally, flows associated with supplied depth grids were not available, therefore, they were estimated from the rating curve associated with the site. In some instances, the USGS inundation studies did provide flows associated with supplied depth grids and these supplied flows were used in place of the rating curve. Flood maps, corresponding to Action, Minor, Moderate, and Major flood categories were programmatically selected for each site and assessed. It should be noted that not all AHPS sites had depth grids available for evaluation for every flood category. Additionally, some USGS inundation sites and NWS inundation sites were co-located. The USGS and NWS datasets were treated independently as there may have been differences in the associated flows as well as the benchmark grids themselves.   
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132696826-45ebb53d-022a-422f-ae54-0ef2de62df24.png width="500">
+    <img src=https://user-images.githubusercontent.com/69594899/132696826-45ebb53d-022a-422f-ae54-0ef2de62df24.png width="375">
 </p>
 
 <p align="center">
@@ -88,7 +88,7 @@ To accomplish the area-based evaluations, benchmark datasets, depth grids from B
 To perform comparisons on a rapid and regional basis, an automated evaluation software system was designed and used to perform the area-based comparisons. This area-based comparison, known hereafter as the Alpha Test, produced FIM inundation maps using the supplied or estimated flows associated with benchmark data, overlaid the FIM-based inundation grids on the benchmark datasets, and produced a contingency raster consisting of all four contingency categories as well as masked areas (Figure 7). It then calculated a range of contingency metrics and recorded them to a CSV file. 
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132701325-a1c85f97-9e90-4a5a-9c38-483413bc50d9.png width="1000">
+    <img src=https://user-images.githubusercontent.com/69594899/132701325-a1c85f97-9e90-4a5a-9c38-483413bc50d9.png width="750">
 </p>
 <p align="center">
     <em>Figure 7: Example contingency raster creation.<em>
