@@ -9,6 +9,14 @@ Cahaba supports a "full-resolution" (FR) and "mainstem" (MS) configurations. The
 
 The development of multiple configurations is a workaround for a well-documented issue observed in a FR-only HAND grid, where generated FIMs tend to underpredict inundation in main-stem rivers. This specific type of underprediction results from FIM restriction at HAND catchment boundaries.
 
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/69594899/132707878-fd9145d2-b837-4c7b-89ea-4f9191c42bff.png width="800">
+</p>
+
+<p align="center">
+    <em> Example of MS (left) and FR (right) configurations for HUC 12090301.<em>
+</p>
+
 ### Source Data
 Cahaba data sources include the NHDPlus HR, the National Water Model (NWM), the Advanced Hydrologic Prediction Service (AHPS), the National Levee Database (NLD), the USGS Watershed Boundary Dataset (WBD), and other ancillary datasets.
 
