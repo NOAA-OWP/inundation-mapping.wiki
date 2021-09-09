@@ -10,7 +10,7 @@ Cahaba supports a "full-resolution" (FR) and "mainstem" (MS) configurations. The
 The development of multiple configurations is a workaround for a well-documented issue observed in a FR-only HAND grid, where generated FIMs tend to underpredict inundation in main-stem rivers. This specific type of underprediction results from FIM restriction at HAND catchment boundaries.
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132707878-fd9145d2-b837-4c7b-89ea-4f9191c42bff.png width="800">
+    <img src=https://user-images.githubusercontent.com/69594899/132707878-fd9145d2-b837-4c7b-89ea-4f9191c42bff.png width="600">
 </p>
 
 <p align="center">
