@@ -55,7 +55,7 @@ Results from high quality flood studies  performed on small river segments, typi
 
 An area-based comparison was employed using a contingency table approach.
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132696844-8fd28c5a-7f65-433a-9bf2-f01129f6ce90.png width="500">
+    <img src=https://user-images.githubusercontent.com/69594899/132701517-88cc357a-d4d5-438d-a034-7c9114677f23.png width="500">
 </p>
 <p align="center">
     <em>Figure 3: Example contingency map.<em>
@@ -84,5 +84,14 @@ Sampson et al. (2015) notes that POD, which is sometimes referred to as “hit r
 To accomplish the area-based evaluations, benchmark datasets, depth grids from BLE and AHPS sites, were converted to binary rasters with areas of inundation encoded as a 1 and areas of no flooding encoded as a 0. The binary rasters were reprojected and resampled to align with FIM projection and resolution. Once a FIM map is created, using the input flows associated with the benchmark dataset, it is overlaid with the benchmark dataset and a contingency raster is created consisting of the four contingency table categories. A contingency table is populated by summing up the total area under each contingency category. An additional masked category is added to exclude areas such as lakes and levee protected areas (as supplied by the National Levee Database), where FIM is not well suited, from the calculations. The processing unit for FIM as well as BLE is the HUC 8 watershed and this serves as the domain extent for BLE contingency evaluations. The domain extent for AHPS studies is the maximum flood map within the static library for that site.
 
 To perform comparisons on a rapid and regional basis, an automated evaluation software system was designed and used to perform the area-based comparisons. This area-based comparison, known hereafter as the Alpha Test, produced FIM inundation maps using the supplied or estimated flows associated with benchmark data, overlaid the FIM-based inundation grids on the benchmark datasets, and produced a contingency raster consisting of all four contingency categories as well as masked areas (Figure 7). It then calculated a range of contingency metrics and recorded them to a CSV file. 
+
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/69594899/132701325-a1c85f97-9e90-4a5a-9c38-483413bc50d9.png width="1000">
+</p>
+<p align="center">
+    <em>Figure 7: Example contingency raster creation.<em>
+</p>
+
+
 
 
