@@ -2,11 +2,10 @@ The Cahaba repository includes functionality to evaluate the performance of HAND
 
 # Evaluation Method
 
-##  Introduction
 Multiple benchmark dataset types and analysis methods allow evaluation of the predictive skill of modeled flood inundation maps (FIMs). The section discusses these benchmark data types and analysis methods in detail.
 
 ### Benchmark Data
-Evaluation uses either event-based or model-based benchmark datasets as appropriate. Some of the event-based benchmark dataset options include, but are not limited to: 
+Evaluation techniques can use event-based or model-based benchmark datasets as appropriate. Some of the event-based benchmark dataset options include, but are not limited to: 
 
 1) Observed high water marks collected after a flood event, 
 2) Remotely sensed imagery (optical or synthetic aperture radar are commonly used), 
