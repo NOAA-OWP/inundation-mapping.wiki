@@ -1,6 +1,6 @@
 The Cahaba repository includes functionality to evaluate the performance of HAND-derived FIMs using benchmark data derived from comparisons against FEMA BLE and NWS models. The following describes the basic evaluation methodology used in the Cahaba evaluation software.
 
-# Evaluation Method
+# Background
 
 Multiple benchmark dataset types and analysis methods allow evaluation of the predictive skill of modeled flood inundation maps (FIMs). The section discusses these benchmark data types and analysis methods in detail.
 
@@ -20,8 +20,9 @@ Multiple methods exist for the evaluation of FIMs. Some of these methods include
 3) Comparison of modeled FIM to field-collected high water marks, and 
 4) Comparison of rating curves between FIM model and benchmark models of a known quality.
 
-While a full-scale evaluation effort using all of these benchmark datasets and analysis methods is possible, the Cahaba repository currently supports Benchmark Data option 4 and Analysis Method 1, i.e. a spatial comparison between modeled FIM and model-based benchmark data. In Cahaba, this spatial analysis is called the Alpha Test.
 
+# Cahaba Implementation
+While a full-scale evaluation effort using all of the aforementioned benchmark datasets and analysis methods is possible, the Cahaba repository currently supports Benchmark Data option 4 and Analysis Method 1, i.e. a spatial comparison between modeled FIM and model-based benchmark data. In Cahaba, this spatial analysis is called the Alpha Test.
 ## Selected Benchmark Data
 
 ### FEMA BLE
