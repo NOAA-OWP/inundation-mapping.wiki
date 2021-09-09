@@ -53,7 +53,7 @@ Results from high quality flood studies  performed on small river segments, typi
 
 ## Analysis
 
-An area-based comparison was employed using a contingency table approach.
+An area-based comparison is employed using a contingency table approach.
 <p align="center">
     <img src=https://user-images.githubusercontent.com/69594899/132701517-88cc357a-d4d5-438d-a034-7c9114677f23.png width="500">
 </p>
@@ -91,3 +91,16 @@ To perform comparisons on a rapid and regional basis, an automated evaluation so
 <p align="center">
     <em>Figure 7: Example contingency raster creation.<em>
 </p>
+
+
+# Sources
+
+“FEMA Estimated Base Flood Elevation (estBFE) Viewer”, Federal Emergency Management Agency (FEMA), https://webapps.usgs.gov/infrm/estbfe/  (FEMA BLE datasets retrieved from this website)
+
+“Flood Inundation Mapper”, United States Geological Survey (USGS), https://fim.wim.usgs.gov/fim/  (USGS FIM data retrieved via personal correspondence with Nicholas Estes)        
+
+“NOAA Inundation Mapping Locations”, National Oceanic and Atmospheric Administration (NOAA),  https://water.weather.gov/ahps/inundation.php (NWS AHPS inundation maps retrieved from this website)
+
+Sampson, C. C., Smith, A. M., Bates, P. D., Neal, J. C., Alfieri, L., & Freer, J. E. (2015). A high‐resolution global flood hazard model. Water resources research, 51(9), 7358-7381.
+
+Wing, O. E., Sampson, C. C., Bates, P. D., Quinn, N., Smith, A. M., & Neal, J. C. (2019). A flood inundation forecast of Hurricane Harvey using a continental-scale 2D hydrodynamic model. Journal of Hydrology X, 4, 100039.
