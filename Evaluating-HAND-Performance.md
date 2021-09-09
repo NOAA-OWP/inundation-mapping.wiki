@@ -88,10 +88,10 @@ To accomplish the area-based evaluations, benchmark datasets, depth grids from B
 To perform comparisons on a rapid and regional basis, an automated evaluation software system was designed and used to perform the area-based comparisons. This area-based comparison, known hereafter as the Alpha Test, produced FIM inundation maps using the supplied or estimated flows associated with benchmark data, overlaid the FIM-based inundation grids on the benchmark datasets, and produced a contingency raster consisting of all four contingency categories as well as masked areas (Figure 7). It then calculated a range of contingency metrics and recorded them to a CSV file. 
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132701325-a1c85f97-9e90-4a5a-9c38-483413bc50d9.png width="750">
+    <img src=https://user-images.githubusercontent.com/69594899/132701325-a1c85f97-9e90-4a5a-9c38-483413bc50d9.png width="850">
 </p>
 <p align="center">
-    <em>Figure 7: Example contingency raster creation.<em>
+    <em>Figure 7: Example contingency raster creation for a HUC8.<em>
 </p>
 
 
