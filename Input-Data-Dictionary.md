@@ -128,7 +128,7 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 
 ***
 
-## Bathymetry/Channel Geometry
+## Bathymetry/Channel Bankfull Geometry
 
 **Location:**
 `/inputs/bathymetry/`
@@ -136,4 +136,4 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 **Files:**
 Two options for input regression-based channel geometry bankfull estimates (channel topwidth, channel depth, and channel cross section area):
 * `BANKFULL_CONUS.txt`: Option 1: Wieczorek (2018) bankfull geometry (derived with Bieger (2015) regression)
-* `nwm_route_link_geom_BED.csv`: Option 2: NWM Route Link bankfull geometry (Blackburn-Lynch regression)
+* `nwm_route_link_geom_BED.csv`: Option 2: NWM RouteLink bankfull geometry (derived with Blackburn-Lynch (2017) regression)
