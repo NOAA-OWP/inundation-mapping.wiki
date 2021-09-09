@@ -1,6 +1,4 @@
-The Cahaba repository includes functionality to evaluate the performance of HAND-derived FIMs using benchmark data derived from comparisons against FEMA BLE and NWS models. The following describes the basic evaluation methodology and provides an example of code usage for users who wish to do their own evaluations using Cahaba.
-
-**Note: Sample datasets for evaluation are provided through the ESIP S3 bucket. Please see the [README](https://github.com/NOAA-OWP/cahaba/blob/dev/README.md) for instructions on how to access.**
+The Cahaba repository includes functionality to evaluate the performance of HAND-derived FIMs using benchmark data derived from comparisons against FEMA BLE and NWS models. The following describes the basic evaluation methodology used in the Cahaba evaluation software.
 
 # Evaluation Method
 
@@ -23,7 +21,7 @@ Multiple methods exist for the evaluation of FIMs. Some of these methods include
 3) Comparison of modeled FIM to field-collected high water marks, and 
 4) Comparison of rating curves between FIM model and benchmark models of a known quality.
 
-While a full-scale evaluation effort using all of these benchmark datasets and analysis methods is possible, the Cahaba repository currently supports Benchmark Data option 4 and Analysis Method 1, i.e. a spatial comparison between modeled FIM and model-based benchmark data.
+While a full-scale evaluation effort using all of these benchmark datasets and analysis methods is possible, the Cahaba repository currently supports Benchmark Data option 4 and Analysis Method 1, i.e. a spatial comparison between modeled FIM and model-based benchmark data. In Cahaba, this spatial analysis is called the Alpha Test.
 
 ## Selected Benchmark Data
 
@@ -93,7 +91,3 @@ To perform comparisons on a rapid and regional basis, an automated evaluation so
 <p align="center">
     <em>Figure 7: Example contingency raster creation.<em>
 </p>
-
-
-# Code Example
-
