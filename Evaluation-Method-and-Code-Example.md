@@ -1,6 +1,8 @@
-# HAND Evaluation Method
+The Cahaba repository includes functionality to evaluate the performance of HAND-derived FIMs using benchmark data derived from comparisons against FEMA BLE and NWS models. The following describes the basic evaluation methodology and provides an example of code usage for users who wish to do their own evaluations using Cahaba.
 
-The Cahaba repository includes functionality to evaluate the performance of HAND-derived FIMs using benchmark data derived from comparisons against FEMA BLE and NWS models.
+**Note: Sample datasets for evaluation are provided through the ESIP S3 bucket. Please see the [README](https://github.com/NOAA-OWP/cahaba/blob/dev/README.md) for instructions on how to access.**
+
+# Evaluation Method
 
 ##  Introduction
 Multiple benchmark dataset types and analysis methods allow evaluation of the predictive skill of modeled flood inundation maps (FIMs). The section discusses these benchmark data types and analysis methods in detail.
