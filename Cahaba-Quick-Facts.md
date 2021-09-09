@@ -30,7 +30,7 @@ The Cahaba team has developed automated evaluation software to measure FIM perfo
 See [Evaluating HAND Performance](https://github.com/NOAA-OWP/cahaba/wiki/Evaluating-HAND-Performance) for more information.
 
 ### Estimating Bathymetry
-The 3DEP 10-meter terrain does not account for bathymetry because, in most instances, the elevation along streams reflects a water surface elevation at the time the DEM was captured, not the channel bottom. This means that the drainage elevation or 0 values in the HAND grid do not represent the elevation of the channel bottom. As such, FIM estimation has a tendency to overestimate FIM extent during smaller or moderate flood events. Overestimation of FIM extent caused by missing bathymetry is lessened during larger flood events, as missing channel storage accounts for a smaller proportion of overall flow in the river. 
+The 3DEP 10-meter terrain does not account for bathymetry because, in most instances, the elevation along streams reflects a water surface elevation at the time the DEM was captured, not the channel bottom. This means that the drainage elevation or 0 values in the HAND grid do not represent the elevation of the channel bottom. As such, FIM estimation has a tendency to overestimate FIM extent during smaller or moderate flood events. 
 
 ![Channel cross section view with "missing" bathymetry](https://user-images.githubusercontent.com/69868854/132716994-1cce9d3b-bbcb-4e75-af0e-3d3f10b257b0.png)
 
