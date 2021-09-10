@@ -193,7 +193,7 @@ The unique NWM segments from the above passes were collected into a mainstems da
 Once the appropriate NWM feature IDs are determined, the information is written to a flow file consisting of the NWM feature ID and the flow (in CMS).  The Alpha Test then ingests the flow file and HAND data for the site and creates a contingency raster and calculates metrics (Figure A.9).
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132868335-2aa7e44c-6d50-438b-ac4c-3f110325e6e7.png width="800">
+    <img src=https://user-images.githubusercontent.com/69594899/132878890-862679cc-0ad1-4cbb-898a-e39179046f24.png width="800">
 </p>
 <p align="center">
     <em>Figure A.9: Evaluation workflow for AHPS locations.<em>
