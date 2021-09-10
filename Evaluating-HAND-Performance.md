@@ -96,12 +96,12 @@ To perform comparisons on a rapid and regional basis, an automated evaluation so
 
 # Sources
 
-“FEMA Estimated Base Flood Elevation (estBFE) Viewer”, Federal Emergency Management Agency (FEMA), https://webapps.usgs.gov/infrm/estbfe/  (FEMA BLE datasets retrieved from this website)
+1. “FEMA Estimated Base Flood Elevation (estBFE) Viewer”, Federal Emergency Management Agency (FEMA), https://webapps.usgs.gov/infrm/estbfe/  (FEMA BLE datasets retrieved from this website)
 
-“Flood Inundation Mapper”, United States Geological Survey (USGS), https://fim.wim.usgs.gov/fim/  (USGS FIM data retrieved via personal correspondence with Nicholas Estes)        
+2. “Flood Inundation Mapper”, United States Geological Survey (USGS), https://fim.wim.usgs.gov/fim/  (USGS FIM data retrieved via personal correspondence with Nicholas Estes)        
 
-“NOAA Inundation Mapping Locations”, National Oceanic and Atmospheric Administration (NOAA),  https://water.weather.gov/ahps/inundation.php (NWS AHPS inundation maps retrieved from this website)
+3. “NOAA Inundation Mapping Locations”, National Oceanic and Atmospheric Administration (NOAA),  https://water.weather.gov/ahps/inundation.php (NWS AHPS inundation maps retrieved from this website)
 
-Sampson, C. C., Smith, A. M., Bates, P. D., Neal, J. C., Alfieri, L., & Freer, J. E. (2015). A high‐resolution global flood hazard model. Water resources research, 51(9), 7358-7381.
+4. Sampson, C. C., Smith, A. M., Bates, P. D., Neal, J. C., Alfieri, L., & Freer, J. E. (2015). A high‐resolution global flood hazard model. Water resources research, 51(9), 7358-7381.
 
-Wing, O. E., Sampson, C. C., Bates, P. D., Quinn, N., Smith, A. M., & Neal, J. C. (2019). A flood inundation forecast of Hurricane Harvey using a continental-scale 2D hydrodynamic model. Journal of Hydrology X, 4, 100039.
+5. Wing, O. E., Sampson, C. C., Bates, P. D., Quinn, N., Smith, A. M., & Neal, J. C. (2019). A flood inundation forecast of Hurricane Harvey using a continental-scale 2D hydrodynamic model. Journal of Hydrology X, 4, 100039.
