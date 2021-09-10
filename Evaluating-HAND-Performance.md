@@ -140,7 +140,7 @@ The NWM feature IDs and flow values (in CMS) were then written to a flow file.  
 The Alpha Test requires a flow file and to find an appropriate HAND stage using the HAND synthetic rating curves. This stage value is selected on the HAND grid on a catchment basis and ultimately constitutes the FIM map (Figure A.4).
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132868257-88b18347-5405-4797-9623-8aeecc4f6531.png width="800">
+    <img src=https://user-images.githubusercontent.com/69594899/132877675-234edbbb-f63a-4179-871c-f40e373a9e9b.png width="800">
 </p>
 <p align="center">
     <em>Figure A.4: Flow file to map creation using the HAND synthetic rating curve.<em>
