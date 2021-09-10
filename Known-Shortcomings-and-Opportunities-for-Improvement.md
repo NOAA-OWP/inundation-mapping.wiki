@@ -19,6 +19,9 @@ Some of the ongoing efforts to optimize Manning N include, but are not limited t
 * Using Manning N values established by studies of landcover
 * Real-time Manning N adjustments using priori knowledge or observed FIM boundaries by FIM users
 
+#### Thalweg "Notch" Resulting from Longitudinal Elevation Drops
+In hydroconditioning, DEMs are treated so that thalwegs elevations are forced to decrease in the downstream direction. Occasionally, a large thalweg drop is encountered and the following thalweg pixel elevations may be unrealistically lower than its adjacent pixel elevations. There are some checks to protect against some of this behavior, but it is still a [lingering issue](https://github.com/NOAA-OWP/cahaba/issues/303).
+
 ## Opportunities for Improvement
 
 #### LiDAR Testing
