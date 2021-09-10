@@ -131,7 +131,7 @@ BLE grids were transposed to the same resolution and coordinate system as FIM pr
 The NWM feature IDs and flow values (in CMS) were then written to a flow file.  The Alpha Test then ingests the flow file and HAND data for the site and creates a contingency raster and calculates metrics (Figure A.3).
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132868243-1ea357fa-033d-450c-8053-4e6eef3c076a.png width="800">
+    <img src=https://user-images.githubusercontent.com/69594899/132877372-bc678d7d-ffff-47ab-96de-6a0fd5721fcf.png width="800">
 </p>
 <p align="center">
     <em>Figure A.3: BLE evaluation workflow.<em>
