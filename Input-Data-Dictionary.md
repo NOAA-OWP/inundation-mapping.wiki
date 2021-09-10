@@ -73,7 +73,7 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 
 ***
 
-## Ocean and Great Lakes Masking layers
+## Ocean and Great Lakes Masking Layers
 
 **Location:**
 `/inputs/landsea/`
