@@ -1,7 +1,5 @@
 This page contains descriptions of the Cahaba input data. This page will be updated over time as the Cahaba codebase evolves.
 
-**Note:** Not all of these files are necessary for the `fim_run.sh` process.
-
 ## National Water Model (NWM) Hydrofabric
 
 **Location:**
