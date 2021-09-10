@@ -177,7 +177,7 @@ Once the inundation maps were selected flows were calculated using the site rati
 In order to create FIM, a flow and a National Water Model (NWM) feature ID (attributed as feature_id) must be specified. NWM feature IDs associated with a AHPS site were determined using the OWP-WRDS API. The AHPS evaluations were assessed using the mainstems configuration and only NWM mainstems segments were selected. To ensure that only mainstems segments were selected a multi-pass system was developed:
 
 1. Using the WRDS API, a collection of previously defined upstream gages were traced downstream all the way to the ocean outlet
-2. All AHPS locations that were attributed “rfc_forecast_pt == True” were selected and traced downstream all the way to the ocean outlet.
+2. All AHPS locations that were attributed `rfc_forecast_pt == True` were selected and traced downstream all the way to the ocean outlet.
 3. All AHPS sites that contained inundation libraries were selected and traced downstream all the way to the ocean outlet.
 4. All AHPS sites in Hawaii/Puerto Rico/ Virgin Islands were selected and traced downstream all the way to the ocean outlet.
 
