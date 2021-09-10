@@ -168,7 +168,7 @@ The selected benchmark grid was transformed to a binary raster so that values of
 Once the inundation maps were selected flows were calculated using the site rating curve. Typically, there were two sources for rating curves, the National River Location Database (NRLDB) and the USGS rating curve, and preference was given to the USGS rating curve. The rating curve is converted to an elevation (NAVD88) using the site datum.  A flow value is interpolated from the rating curve using the elevation of the selected flood map (Figure A.7). This flow value is then written to a flow file.  
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132868308-4d36485a-6f2b-4966-9c24-e3815f29f690.png width="800">
+    <img src=https://user-images.githubusercontent.com/69594899/132878560-4e748b73-6e58-436d-8902-e5b92984676f.png width="650">
 </p>
 <p align="center">
     <em>Figure A7: Flows associated with a static flood grid determined using the site rating curve. Benchmark grid elevations were determined from the gridname.<em>
