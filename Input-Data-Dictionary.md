@@ -11,22 +11,8 @@ This page contains descriptions of the Cahaba input data. This page will be upda
 * `nwm_catchments.gpkg`: NWM v2.1 catchments, converted to geopackage, with added attribute `mainstem` to define mainstem catchments.
 * `nwm_flows.gpkg`: NWM v2.1 flowlines, converted to geopackage, with added attribute `mainstem` to define mainstem segments.
 * `nwm_lakes.gpkg`: NWM v2.1 lakes, converted to geopackage.
-* `nwm_lakes_fix_geom.gpkg`: NWM v2.1 lakes, converted to geopackage with edits. This layer is not used in FIM generation.
 
 ***
-
-## Advanced Hydrologic Prediction Service (AHPS) Sites
-**Location:**
-`/inputs/ahps_sites/`
-
-**Files:**
-* `nws_lid.gpkg`: National Weather Service (NWS) LID sites used for mainstem modeling, retrieved from the WRDS Location Database*. This layer is not used in FIM generation.
-
-*The WRDS Location Database is accessible only within the NWC network, but the `nws_lid.gpkg` file has been made available for general use.
-
-
-***
-
 
 ## National Hydrologic Dataset Plus High Resolution (NHDPlus HR) Elevation Rasters
 **Location:**
@@ -50,21 +36,7 @@ Files are stored by HUC4s (Hydrologic Unit Code 4) in the following structure, w
 
 [**Original Data Source**](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)
 
-
 ***
-
-
-## United States Geological Survey (USGS) Gages
-**Location:**
-
-**Files:**
-* `usgs_gages.gpkg`: Geopackage with active USGS gages.
-* `usgs_rating_curves.csv`: Rating curve data for active USGS gages. This layer is not used in FIM generation.
-* `catfim_flows_cms.csv`: Streamflows at categorical FIM thresholds for each NWM v2.1 segment. This layer is not used in FIM generation.
-
-
-***
-
 
 ## National Levee Database (NLD) Vectors
 **Location:**
@@ -76,15 +48,6 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 * `/huc2_levee_poly/nld_poly_preprocessed_XX.gpkg`: Geopackages containing HUC2 levee protected area polygons
 
 [**Original Data Source**](https://levees.sec.usace.army.mil/)
-
-
-
-***
-
-
-## United States Geological Survey Coordinate Reference System Information
-**Location:** `/inputs/usgs.wkt`
-
 
 ***
 
@@ -99,9 +62,7 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 * `included_huc8_ms.list`: A list of HUC8s allowed for processing in the mainstem (MS) configuration.
 * `included_huc8.list`: A list of HUC8s allowed for processing in the full-resolution (FR) configuration.
 
-
 ***
-
 
 ## Watershed Boundary Dataset (WBD)
 **Location:** `/inputs/wbd/`
