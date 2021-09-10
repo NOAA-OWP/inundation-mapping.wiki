@@ -21,7 +21,7 @@ Multiple methods exist for the evaluation of FIMs. Some of these methods include
 4) Comparison of rating curves between FIM model and benchmark models of a known quality.
 
 
-# Cahaba Implementation
+# Cahaba Implementation (Alpha Test)
 While a full-scale evaluation effort using all of the aforementioned benchmark datasets and analysis methods is possible, the Cahaba repository currently supports Benchmark Data option 4 and Analysis Method 1, i.e. a spatial comparison between modeled FIM and model-based benchmark data. **In Cahaba, this spatial analysis is called the Alpha Test.**
 ## Selected Benchmark Data
 
