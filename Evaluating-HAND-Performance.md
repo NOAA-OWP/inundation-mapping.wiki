@@ -122,7 +122,7 @@ BLE datasets contain spatial data including model cross sections attributed with
 BLE grids were transposed to the same resolution and coordinate system as FIM products. Inundated areas are coded as 1 and dry areas as 0 and are clipped to the HUC 8 boundary during the Alpha Test (Figure A.2).
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132868231-a5db86b8-c4f8-4d9c-8144-3f652758afc4.png width="500">
+    <img src=https://user-images.githubusercontent.com/69594899/132871963-4f252c6c-5d3c-4ebf-829c-88242a2aa12a.png width="500">
 </p>
 <p align="center">
     <em>Figure A.2: BLE data converted from depth to binary (wet = 1, dry = 0).<em>
