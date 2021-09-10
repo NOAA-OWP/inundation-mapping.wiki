@@ -94,7 +94,6 @@ To perform comparisons on a rapid and regional basis, an automated evaluation so
     <em>Figure 7: Example contingency raster creation for a HUC8.<em>
 </p>
 
-
 # Sources
 
 “FEMA Estimated Base Flood Elevation (estBFE) Viewer”, Federal Emergency Management Agency (FEMA), https://webapps.usgs.gov/infrm/estbfe/  (FEMA BLE datasets retrieved from this website)
