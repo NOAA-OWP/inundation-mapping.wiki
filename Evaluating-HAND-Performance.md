@@ -205,6 +205,3 @@ There were a number of AHPS sites that had inundation studies performed (both US
 2. Missing HAND or crosswalk errors
 3. Some USGS studies spanned multiple AHPS sites with multiple flows specified at a site
 4. Entirely within a waterbody (no FIM mapping)
-
-For the plots in this paper comparing FIM1, FIM2, and FIM3, evaluations occurred at 82 of the 133 USGS sites and 154 of the 189 NWS sites with inundation maps.  As evaluations continue, additional sites will be added where possible.
-
