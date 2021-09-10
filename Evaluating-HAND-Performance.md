@@ -94,6 +94,7 @@ To perform comparisons on a rapid and regional basis, an automated evaluation so
     <em>Figure 7: Example contingency raster creation for a HUC8.<em>
 </p>
 
+
 # Sources
 
 1. “FEMA Estimated Base Flood Elevation (estBFE) Viewer”, Federal Emergency Management Agency (FEMA), https://webapps.usgs.gov/infrm/estbfe/  (FEMA BLE datasets retrieved from this website)
@@ -105,3 +106,105 @@ To perform comparisons on a rapid and regional basis, an automated evaluation so
 4. Sampson, C. C., Smith, A. M., Bates, P. D., Neal, J. C., Alfieri, L., & Freer, J. E. (2015). A high‐resolution global flood hazard model. Water resources research, 51(9), 7358-7381.
 
 5. Wing, O. E., Sampson, C. C., Bates, P. D., Quinn, N., Smith, A. M., & Neal, J. C. (2019). A flood inundation forecast of Hurricane Harvey using a continental-scale 2D hydrodynamic model. Journal of Hydrology X, 4, 100039.
+
+# Appendix: Benchmark Data Generation and Evaluation Process
+
+## BLE Evaluation
+BLE datasets contain spatial data including model cross sections attributed with flows for each cross section. These cross sections are intersected against the NWM river network (Figure A.1). The median flow for each segment is then calculated and used in flow file creation.
+
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/69594899/132868211-17d1be48-c0ec-4307-8ecd-21e2ccedf8da.png width="400">
+</p>
+<p align="center">
+    <em>Figure A.1: BLE Cross sections are intersected with NWM stream segments to get a flow value for each segment.<em>
+</p>
+
+BLE grids were transposed to the same resolution and coordinate system as FIM products. Inundated areas are coded as 1 and dry areas as 0 and are clipped to the HUC 8 boundary during the Alpha Test (Figure A.2).
+
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/69594899/132868231-a5db86b8-c4f8-4d9c-8144-3f652758afc4.png width="500">
+</p>
+<p align="center">
+    <em>Figure A.2: BLE data converted from depth to binary (wet = 1, dry = 0).<em>
+</p>
+
+The NWM feature IDs and flow values (in CMS) were then written to a flow file.  The Alpha Test then ingests the flow file and HAND data for the site and creates a contingency raster and calculates metrics (Figure A.3).
+
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/69594899/132868243-1ea357fa-033d-450c-8053-4e6eef3c076a.png width="800">
+</p>
+<p align="center">
+    <em>Figure A.3: BLE evaluation workflow.<em>
+</p>
+
+The Alpha Test requires a flow file and to find an appropriate HAND stage using the HAND synthetic rating curves. This stage value is selected on the HAND grid on a catchment basis and ultimately constitutes the FIM map (Figure A.4).
+
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/69594899/132868257-88b18347-5405-4797-9623-8aeecc4f6531.png width="800">
+</p>
+<p align="center">
+    <em>Figure A.4: Flow file to map creation using the HAND synthetic rating curve.<em>
+</p>
+
+## AHPS Evaluation
+A typical AHPS dataset consisted of a static inundation library spanning a range of flood elevations. The static inundation library typically spanned across all four flood categories (Action, Minor, Moderate, Major). The Alpha Test evaluation considered four benchmark grids per AHPS site corresponding to the Action, Minor, Moderate, Major flood categories. The elevation (NAVD 88) for the benchmark grids was supplied. The benchmark grids were selected by converting the site categorical flood stages to elevations using the site datum. For example, if a site had an Action stage of 10 ft and a datum of 100 ft, the stage value is converted to an elevation by adding the datum (100 ft + 10 ft), this Action elevation (NAVD88) was then used to select an appropriate benchmark grid in the AHPS library. If the site datum was not in the proper vertical datum (e.g NGVD29) then it was converted to NAVD88 using the NOAA Tidal API (https://vdatum.noaa.gov/docs/services.html) prior to converting a flood category stage to elevation. A benchmark depth grid was selected for evaluation if its elevation was greater than or equal to the categorical flood elevation within 1 ft (Figure A.5). The Alpha Test evaluation extent was the maximum modeled depth grid for each site. This approach allows for automation, however, it is possible for false positives to be neglected for areas outside the analysis extent where the FIM method produces wet areas.
+
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/69594899/132868276-67a00564-81cb-475f-8fb9-a57b00852dbe.png width="800">
+</p>
+<p align="center">
+    <em>Figure A.5: Selecting inundation grids for evaluation from a static AHPS library.<em>
+</p>
+
+The selected benchmark grid was transformed to a binary raster so that values of 1 were wet and 0 were dry. The maximum inundation map for the static library served as the domain extent and the benchmark flood map and contingency metrics were only calculated within the domain extent (Figure A.6)
+
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/69594899/132868292-80e52e54-1993-4023-b41f-13054d8abc9c.png width="800">
+</p>
+<p align="center">
+    <em>Figure A.6: Benchmark map creation for AHPS sites.<em>
+</p>
+
+Once the inundation maps were selected flows were calculated using the site rating curve. Typically, there were two sources for rating curves, the National River Location Database (NRLDB) and the USGS rating curve, and preference was given to the USGS rating curve. The rating curve is converted to an elevation (NAVD88) using the site datum.  A flow value is interpolated from the rating curve using the elevation of the selected flood map (Figure A.7). This flow value is then written to a flow file.  
+
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/69594899/132868308-4d36485a-6f2b-4966-9c24-e3815f29f690.png width="800">
+</p>
+<p align="center">
+    <em>Figure A7: Flows associated with a static flood grid determined using the site rating curve. Benchmark grid elevations were determined from the gridname.<em>
+</p>
+
+In order to create FIM, a flow and a National Water Model (NWM) feature ID (attributed as feature_id) must be specified. NWM feature IDs associated with a AHPS site were determined using the OWP-WRDS API. The AHPS evaluations were assessed using the mainstems configuration and only NWM mainstems segments were selected. To ensure that only mainstems segments were selected a multi-pass system was developed:
+
+1. Using the WRDS API, a collection of previously defined upstream gages were traced downstream all the way to the ocean outlet
+2. All AHPS locations that were attributed “rfc_forecast_pt == True” were selected and traced downstream all the way to the ocean outlet.
+3. All AHPS sites that contained inundation libraries were selected and traced downstream all the way to the ocean outlet.
+4. All AHPS sites in Hawaii/Puerto Rico/ Virgin Islands were selected and traced downstream all the way to the ocean outlet.
+
+The unique NWM segments from the above passes were collected into a mainstems database which constitutes all possible mainstems segments. When an individual AHPS site is assessed, it is traced upstream and downstream 10 miles in each direction using the WRDS API and then intersected against the mainstems database (Figure A8). The WRDS API selects all NWM feature IDs upstream of a site, including all tributary segments. By intersecting against the mainstems database these tributary segments are filtered out and FIM is only generated on mainstems.
+
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/69594899/132868324-f992e805-a338-473a-9b0b-38467df51469.png width="800">
+</p>
+<p align="center">
+    <em>Figure A8: Selection of mainstem segments associated with AHPS locations.<em>
+</p>
+
+Once the appropriate NWM feature IDs are determined, the information is written to a flow file consisting of the NWM feature ID and the flow (in CMS).  The Alpha Test then ingests the flow file and HAND data for the site and creates a contingency raster and calculates metrics (Figure A.9).
+
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/69594899/132868335-2aa7e44c-6d50-438b-ac4c-3f110325e6e7.png width="800">
+</p>
+<p align="center">
+    <em>Figure A.9: Evaluation workflow for AHPS locations.<em>
+</p>
+
+There were a number of AHPS sites that had inundation studies performed (both USGS and NWS), however, they were not evaluated for reasons including:
+
+1. Missing flow data (no rating curve) or no maps within the selection window
+2. Missing HAND or crosswalk errors
+3. Some USGS studies spanned multiple AHPS sites with multiple flows specified at a site
+4. Entirely within a waterbody (no FIM mapping)
+
+For the plots in this paper comparing FIM1, FIM2, and FIM3, evaluations occurred at 82 of the 133 USGS sites and 154 of the 189 NWS sites with inundation maps.  As evaluations continue, additional sites will be added where possible.
+
