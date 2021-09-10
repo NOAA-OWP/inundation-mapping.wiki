@@ -159,7 +159,7 @@ A typical AHPS dataset consisted of a static inundation library spanning a range
 The selected benchmark grid was transformed to a binary raster so that values of 1 were wet and 0 were dry. The maximum inundation map for the static library served as the domain extent and the benchmark flood map and contingency metrics were only calculated within the domain extent (Figure A.6)
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132868292-80e52e54-1993-4023-b41f-13054d8abc9c.png width="800">
+    <img src=https://user-images.githubusercontent.com/69594899/132878311-2388fe39-0298-4e52-9f39-ea2bc08d4229.png width="800">
 </p>
 <p align="center">
     <em>Figure A.6: Benchmark map creation for AHPS sites.<em>
