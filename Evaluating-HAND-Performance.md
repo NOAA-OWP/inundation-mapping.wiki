@@ -1,4 +1,4 @@
-The Cahaba repository includes functionality to evaluate the performance of HAND-derived FIMs using benchmark data derived from comparisons against FEMA BLE and NWS models. This page describes the basic evaluation methodology used in the Cahaba evaluation software.
+The Cahaba repository includes functionality to evaluate the performance of HAND-derived FIMs using benchmark data derived from comparisons against FEMA BLE, USGS, and NWS models. This page describes the basic evaluation methodology used in the Cahaba evaluation software.
 
 # Background
 
