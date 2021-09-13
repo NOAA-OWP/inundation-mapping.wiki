@@ -80,9 +80,9 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 
 **Files:**
 * `water_polygons_us.gpkg`: Geopackage containing polygon boundaries for oceans and seas.
-[**Original Data Source**](https://osmdata.openstreetmap.de/data/water-polygons.html)
+[Original Data Source](https://osmdata.openstreetmap.de/data/water-polygons.html)
 * `gl_water_polygons.gpkg`: Geopackage containing polygon boundaries for the Great Lakes.
-[**Original Data Source**](https://www.glahf.org/data/)
+[Original Data Source](https://www.glahf.org/data/)
 
 
 ***
@@ -94,5 +94,5 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 
 **Files:**
 Two options for input regression-based channel geometry bankfull estimates (channel topwidth, channel depth, and channel cross section area):
-* `BANKFULL_CONUS.txt`: Option 1: Wieczorek et al. (2018) bankfull geometry (derived with Bieger (2015) regression) [**Original Data Source**](https://www.sciencebase.gov/catalog/item/5669a8a4e4b08895842a1d4c)
+* `BANKFULL_CONUS.txt`: Option 1: Wieczorek et al. (2018) bankfull geometry (derived with Bieger (2015) regression) [Original Data Source](https://www.sciencebase.gov/catalog/item/5669a8a4e4b08895842a1d4c)
 * `nwm_route_link_geom_BED.csv`: Option 2: NWM RouteLink bankfull geometry (derived with Blackburn-Lynch (2017) regression)
