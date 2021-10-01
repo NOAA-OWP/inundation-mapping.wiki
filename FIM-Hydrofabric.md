@@ -5,11 +5,11 @@ FIM produces synthetic rating curves for each catchment/stream segment but does 
 
 ### Preprocessing
 
-1. acquire_and_preprocess_inputs.py - downloads NHDPlusHR rasters/vectors as well as the WBD dataset. 
+1. `acquire_and_preprocess_inputs.py` - downloads NHDPlusHR rasters/vectors as well as the WBD dataset. 
 
-2. aggregate_vector_inputs.py - adds NHD value added attributes (VAA), subsets HR stream density for full resolution and mainstem FIM networks, and aggregates streams and headwater point layers for the NWM v2.1 domain.
+2. `aggregate_vector_inputs.py` - adds NHD value added attributes (VAA), subsets HR stream density for full resolution and mainstem FIM networks, and aggregates streams and headwater point layers for the NWM v2.1 domain.
 
-3. preprocess_rasters.py - Reprojects elevation rasters to `USA_Contiguous_Albers_Equal_Area_Conic_USGS_version`, converts elevation from centimeters to meters, sets grid blocksize and nodata value.
+3. `preprocess_rasters.py` - Reprojects elevation rasters to `USA_Contiguous_Albers_Equal_Area_Conic_USGS_version`, converts elevation from centimeters to meters, sets grid blocksize and nodata value.
 
 
 ### Aggregating vectors
