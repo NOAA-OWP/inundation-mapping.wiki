@@ -1,0 +1,25 @@
+### Background
+A hydrofabric is an underlying set of data that is used to create a digital representation of a hydrologic model. The Flood Inundation Mapping (FIM) hydrofabric represents the fundamental components of the FIM model. The FIM v3.x hydrofabric is derived from the National Hydrography Dataset - High Resolution ([NHDPlusHR](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)). FIM v3.x hydrofabric layers include NHDPlusHR-derived streams, NHDPlusHR elevation rasters, the Watershed Boundary Dataset (WBD), NWM v2.1 flowlines, NWM v2.1 catchments, NWM v2.1 lakes, the National Levee Database, USGS gages, RFC forecasting sites (AHPS/NWS), [OpenStreetMap](https://osmdata.openstreetmap.de/data/water-polygons.html) coastal boundaries, and [GLAHF](https://www.glahf.org/data) Great Lakes boundaries.
+
+FIM produces synthetic rating curves for each catchment/stream segment but does not generate streamflow data. The current version of FIM must be crosswalked to the National Water Model (NWM) hydrofabric in order to generate predictions (this is done at the end of FIM). Currently, the NWM hydrofabric is derived from the National Hydrography Dataset - Medium Resolution, which has a lower stream density than the NHDPlusHR stream network. The NHDPlusHR-based FIM hydrofabric must be subset to match the stream network density of the NWM. More information about the NWM hydrofabric can be found [here](https://ral.ucar.edu/sites/default/files/public/projects/wrf_hydro/technical-description-user-guide/wrf-hydro-v5.1.1-technical-description.pdf). 
+
+### Preprocessing
+
+1. acquire_and_preprocess_inputs.py - downloads NHDPlusHR rasters/vectors as well as the WBD dataset. 
+
+2. aggregate_vector_inputs.py - adds NHD value added attributes (VAA), subsets HR stream density for full resolution and mainstem FIM networks, and aggregates streams and headwater point layers for the NWM v2.1 domain.
+
+3. preprocess_rasters.py - Reprojects elevation rasters to `USA_Contiguous_Albers_Equal_Area_Conic_USGS_version`, converts elevation from centimeters to meters, sets grid blocksize and nodata value.
+
+
+### Aggregating vectors
+
+Vector preprocessing is quite detailed and may change as input data is updated or new FIM versions are released. NWM full resolution (FR) headwater points are derived from the headwaters of the NWM v2.1 flowlines layer. RFC forecasting points are used to define mainstem (MS) headwater points. Tracing downstream from these MS headwater points, MS NWM v2.1 stream and catchment segments are identified and labeled using the `mainstem` attribute in the original layers. In addition to headwater points, stream intersection points are defined for HUC4 and HUC8 boundaries. This is to ensure that incoming streams with headwaters beyond the extent of processing are accounted for in the model. 
+
+The following steps are processed on a HUC4 basis and then aggregated into layers covering the entire NWM v2.1 domain.
+* NHD value added attributes are joined to the NHDPlusHR stream layers to provide network traversal information and to filter out coastline and underground conduit features.
+* FR headwater points are used to identify NHDPlusHR headwater segments by proximity. These NHDPlusHR headwater segments are traced downstream and subset to provide a FR stream layer with NHDPlusHR geometry and attributes. A similar approach is to define MS NHDPlusHR segments using RFC forecasting points as headwaters, but like the NWM layers, MS segments are identified in the attributes of the FR layer. 
+* FR headwater points, MS headwater points, and HUC intersection points are all aggregated in to a single layer. Headwater point geometries are adjusted to ensure they are on the NHDPlusHR segments.
+* In the current release, NHDPlusHR headwater segments are split at the adjusted headwater point using linear referencing. This decision was made because the NHDPlusHR stream segments vary widely in length and prevents mapping further upstream than the NWM v2.1 headwaters. This is why the input vector layers have `adj` in the name. MS headwater segment geometry is not altered since it is a subset of the FR network. 
+
+`agg_nhd_headwaters_adj.gpkg` and `agg_nhd_streams_adj.gpkg` are the aggregated products of the workflow describ3ed above and are used as the stream and headwater inputs to FIM 3.
