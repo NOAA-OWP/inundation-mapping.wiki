@@ -1,7 +1,7 @@
 ### Background
 A hydrofabric is an underlying set of data that is used to create a digital representation of a hydrologic model. The Cahaba hydrofabric represents the fundamental components of the flood inundation mapping (FIM) model. The Cahaba hydrofabric is derived from the National Hydrography Dataset - High Resolution ([NHDPlusHR](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)). Cahaba hydrofabric layers include NHDPlusHR-derived streams, NHDPlusHR elevation rasters, the Watershed Boundary Dataset (WBD), NWM v2.1 flowlines, NWM v2.1 catchments, NWM v2.1 lakes, the National Levee Database, USGS gages, RFC forecasting sites (AHPS/NWS), [OpenStreetMap](https://osmdata.openstreetmap.de/data/water-polygons.html) coastal boundaries, and [GLAHF](https://www.glahf.org/data) Great Lakes boundaries.
 
-For more information on these layers, please see the [Cahaba Input Data Dictionary](https://github.com/NOAA-OWP/cahaba/wiki/Input-Data-Dictionary).
+For more information on these layers, please see the Cahaba [Input Data Dictionary](https://github.com/NOAA-OWP/cahaba/wiki/Input-Data-Dictionary).
 
 ### Crosswalking Between Different Hydrofabrics
 The Cahaba FIM model produces synthetic rating curves for each catchment/stream segment but does not generate streamflow data. Catchments in the current implementation of Cahaba must be crosswalked to the National Water Model (NWM) hydrofabric in order to generate predictions (this process occurs towards the end of the HAND production process). Crosswalking is the process by which catchments from one hydrofabric (e.g. Cahaba) are spatially and tabularly related to catchments from another hydrofabric (e.g. NWM).
