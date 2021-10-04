@@ -2,7 +2,7 @@
 Cahaba is currently configured to perform processing at a spatial resolution of 10m. The long-term plan includes a higher-resolution (LiDAR) configuration.
 
 ### Processing Units
-While it is possible to produce HAND data for varying HUC sizes (e.g. HUC4, HUC6, etc.), the Cahaba project performs its processing at the HUC8 scale. All posted Cahaba outputs and model evaluation metrics are generated at the HUC8 scale. HAND and SRC outputs are in meters.
+Cahaba performs its processing at the HUC8 scale. All posted Cahaba outputs and model evaluation metrics are generated at the HUC8 scale. HAND and SRC outputs are in meters.
 
 ### Extent Configurations
 Cahaba supports "full-resolution" (FR) and "mainstem" (MS) configurations. The FR configuration mostly aligns with the National Water Model stream network. The MS configuration mostly aligns with the National Water Model stream segments downstream of official Advanced Hydrologic Prediction Service (AHPS) sites.
