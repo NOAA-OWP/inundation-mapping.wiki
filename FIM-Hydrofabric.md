@@ -10,7 +10,7 @@ Currently, the NWM hydrofabric is derived from the National Hydrography Dataset 
 
 ### Preprocessing
 
-The following Python scripts can be used to download and preprocess the Cahaba input data to prepare it for HAND production. If you are interested in downloading the final outputs, please see instructions on the [Readme](https://github.com/NOAA-OWP/cahaba/blob/dev/README.md).
+The following Python scripts can be used to download and preprocess the Cahaba input data to prepare it for HAND production. If you are interested in downloading the final outputs, please see instructions on the [Read Me](https://github.com/NOAA-OWP/cahaba/blob/dev/README.md).
 
 1. `acquire_and_preprocess_inputs.py` - downloads NHDPlusHR rasters/vectors as well as the WBD dataset. 
 
@@ -18,7 +18,7 @@ The following Python scripts can be used to download and preprocess the Cahaba i
 
 3. `preprocess_rasters.py` - Reprojects elevation rasters to `USA_Contiguous_Albers_Equal_Area_Conic_USGS_version`, converts elevation from centimeters to meters, sets grid blocksize and nodata value.
 
-Please note that a sample of these inputs is available on an Amazon S3 Bucket, made available through ESIP. Please refer to the [Readme](https://github.com/NOAA-OWP/cahaba/blob/dev/README.md) for instructions on how to access.
+Please note that a sample of these inputs is available on an Amazon S3 Bucket, made available through ESIP. Please refer to the [Read Me](https://github.com/NOAA-OWP/cahaba/blob/dev/README.md) for instructions on how to access.
 
 
 ### Aggregating Vectors
