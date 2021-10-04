@@ -10,16 +10,20 @@ Currently, the NWM hydrofabric is derived from the National Hydrography Dataset 
 
 ### Preprocessing
 
+The following Python scripts can be used to download and preprocess the Cahaba input data to prepare it for HAND production. If you are interested in downloading the final outputs, please see instructions on the [Readme](https://github.com/NOAA-OWP/cahaba/blob/dev/README.md).
+
 1. `acquire_and_preprocess_inputs.py` - downloads NHDPlusHR rasters/vectors as well as the WBD dataset. 
 
 2. `aggregate_vector_inputs.py` - adds NHD value added attributes (VAA), subsets HR stream density for full resolution and mainstem FIM networks, and aggregates streams and headwater point layers for the NWM v2.1 domain.
 
 3. `preprocess_rasters.py` - Reprojects elevation rasters to `USA_Contiguous_Albers_Equal_Area_Conic_USGS_version`, converts elevation from centimeters to meters, sets grid blocksize and nodata value.
 
+Please note that a sample of these inputs is available on an Amazon S3 Bucket, made available through ESIP. Please refer to the [Readme](https://github.com/NOAA-OWP/cahaba/blob/dev/README.md) for instructions on how to access.
+
 
 ### Aggregating Vectors
 
-Vector preprocessing is quite detailed and may change as input data is updated or new FIM versions are released. NWM full resolution (FR) headwater points are derived from the headwaters of the NWM v2.1 flowlines layer. RFC forecasting points are used to define mainstem (MS) headwater points. Tracing downstream from these MS headwater points, MS NWM v2.1 stream and catchment segments are identified and labeled using the `mainstem` attribute in the original layers. In addition to headwater points, stream intersection points are defined for HUC4 and HUC8 boundaries. This is to ensure that incoming streams with headwaters beyond the extent of processing are accounted for in the model. 
+Vector preprocessing is an important step, and the details are subject to change as input data is updated or new versions of Cahaba are released. NWM full resolution (FR) headwater points are derived from the headwaters of the NWM v2.1 flowlines layer. RFC forecasting points are used to define mainstem (MS) headwater points. Tracing downstream from these MS headwater points, MS NWM v2.1 stream and catchment segments are identified and labeled using the `mainstem` attribute in the original layers. In addition to headwater points, stream intersection points are defined for HUC4 and HUC8 boundaries. This is to ensure that incoming streams with headwaters beyond the extent of processing are accounted for in the model. 
 
 The following steps are processed at the HUC4 scale and then aggregated into layers covering the entire NWM v2.1 domain.
 * NHD value added attributes are joined to the NHDPlusHR stream layers to provide network traversal information and to filter out coastline and underground conduit features.
@@ -27,4 +31,4 @@ The following steps are processed at the HUC4 scale and then aggregated into lay
 * FR headwater points, MS headwater points, and HUC intersection points are all aggregated in to a single layer. Headwater point geometries are adjusted to ensure they are on the NHDPlusHR segments.
 * In the current release, NHDPlusHR headwater segments are split at the adjusted headwater point using linear referencing. This decision was made because the NHDPlusHR stream segments vary widely in length and this approach prevents mapping further upstream than the NWM v2.1 headwaters. This is why the input vector layers have `adj` in the name. MS headwater segment geometry is not altered since it is a subset of the FR network. 
 
-`agg_nhd_headwaters_adj.gpkg` and `agg_nhd_streams_adj.gpkg` are the aggregated products of the workflow describ3ed above and are used as the stream and headwater inputs to FIM 3.
+`agg_nhd_headwaters_adj.gpkg` and `agg_nhd_streams_adj.gpkg` are the aggregated products of the workflow described above and are used as the stream and headwater inputs to the Cahaba HAND workflow.
