@@ -23,7 +23,7 @@ Cahaba data sources include the NHDPlus HR, the National Water Model (NWM), the 
 See [Input Data Dictionary](https://github.com/NOAA-OWP/cahaba/wiki/Input-Data-Dictionary) for more information.
 
 ### Accuracy
-Generally, the Cahaba HAND is a "high-flow" model, meaning it performs better at higher flows (CSI ~0.65) than at lower flows (CSI ~0.46). Two primary reasons for this behavior are 1) the lack of represented bathymetry in the 10m DEM (HAND underestimates in-channel conveyance area) and 2) the Manning’s roughness values in the Cahaba HAND model have been predominantly optimized for model skill at high magnitude flood conditions (i.e. 100yr+ flows).
+Generally, the Cahaba HAND is a "high-flow" model, meaning it performs better at higher flows than at lower flows. Two primary reasons for this behavior are 1) the lack of represented bathymetry in the 10m DEM (HAND underestimates in-channel conveyance area) and 2) the Manning’s roughness values in the Cahaba HAND model have been predominantly optimized for model skill at high magnitude flood conditions (i.e. 100yr+ flows).
 
 The Cahaba team has developed automated evaluation software to measure FIM performance in multiple flow scenarios. This software is used to ensure that enhancements and bug fixes improve skill broadly across our national testing domain, and to protect against regressions.
 
