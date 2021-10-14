@@ -6,10 +6,11 @@ This page contains descriptions of the Cahaba input data. This page will be upda
 `/inputs/nwm_hydrofabric/`
 
 **Files:**
-* `nwm_catchments.gpkg`: NWM v2.1 catchments, converted to geopackage, with added attribute `mainstem` to define mainstem catchments.
-* `nwm_flows.gpkg`: NWM v2.1 flowlines, converted to geopackage, with added attribute `mainstem` to define mainstem segments.
+* `nwm_catchments.gpkg`: NWM v2.1 catchments, converted to geopackage, with added attribute `mainstem` to define mainstem* catchments.
+* `nwm_flows.gpkg`: NWM v2.1 flowlines, converted to geopackage, with added attribute `mainstem` to define mainstem* segments.
 * `nwm_lakes.gpkg`: NWM v2.1 lakes, converted to geopackage.
 
+*Cahaba defines mainstem as the catchments and segments that are downstream of official River Forecast Center (FRC) forecasting locations.
 ***
 
 ## National Hydrologic Dataset Plus High Resolution (NHDPlus HR) Elevation Rasters
