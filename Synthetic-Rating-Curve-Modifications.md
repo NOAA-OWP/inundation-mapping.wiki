@@ -15,11 +15,27 @@ There are numerous shortcomings with this approach, including but not limited to
 
 ### Bankfull Identification
 To further refine the characterization of in-channel vs. overbank hydraulic processes, it is essential to differentiate the channel geometry vs. the overbank/floodplain geometry. Therefore, we need to estimate the bankfull stage for each individual synthetic rating curve (SRC) produced by HAND. Bankfull discharge is defined as the flow that just fills the channel (reach-averaged channel in HAND) to the tops of the banks where additional flow would begin to inundate the overbank/floodplain area. We use a SRC post-processing module to perform a lookup process using a user provided bankfull discharge input file. Once bankfull stage (and corresponding geometry) are identified we calculate a channel vs. overbank ratio value using the HAND derived volume and hydraulic radius attributes.
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/69868854/139682433-fec474ab-d947-4e41-b56d-8d61fd0a8094.png width="700">
+</p>
+
+<p align="center">
+    <em> Rating curve plot with bankfull stage identified (left) and calculated channel ratio curve using volume and hydraulic radius attributes (right).<em>
+</p>
+
 * Inputs: csv file containing list of feature_ids and corresponding bankfull discharge in cubic meters per second (e.g. NWM recurrence flows)
 * Outputs: new SRC attributes including the channel vs. overbank ratio
 
 ### Variable/Composite Roughness
 Historically, Cahaba HAND has relied on a single Manning’s n (roughness) value that is applied to all stage values within a synthetic rating curve. This configuration forces the user to select a single roughness value that will perform best for a specific type of flood event (e.g. 100yr-500yr flood). Enhancements to the SRC workflow now allow for variable Manning’s n values in an effort to better represent in-channel vs. overbank roughness characterizations. The goal of this enhancement is to bolster the model skill for a range of flood magnitudes (e.g. action, minor, moderate, and major flood thresholds) rather than a single flood magnitude.
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/69868854/139719328-1dbadc93-678e-4166-9a38-9dc4a363e583.png width="700">
+</p>
+
+<p align="center">
+    <em> Rating curve plot with single value roughness (blue) vs. composite roughness ranging from 0.06 to 0.11 (orange).<em>
+</p>
+
 * Inputs: csv file containing list of feature_ids, in-channel roughness, and overbank roughness values
 * Outputs: new SRC attributes including composite roughness and Manning's equation calculated discharge
 
