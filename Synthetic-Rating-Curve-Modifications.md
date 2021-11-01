@@ -1,4 +1,4 @@
-The Cahaba HAND model uses synthetically derived rating curves to relate an input flow value to it's corresponding HAND stage value in order to derive spatial inundation outputs. Synthetic rating curves (SRC) are calculated using the HAND terrain data to compute channel/overbank geometry attributes that feed Manning's equation. Manning's equation is calculated at 0.5ft intervals to derive a reach-level SRC.
+The Cahaba HAND model uses synthetically derived rating curves to relate an input flow value to it's corresponding HAND stage value in order to derive spatial inundation outputs. Synthetic rating curves (SRC) are calculated using the HAND terrain data to compute channel/overbank geometry attributes including reach-average variables for wetted perimeter, hydraulic radius, and cross-section area. Next, Manning's equation is calculated at 0.5ft intervals to derive a reach-averaged SRC for every unique flowline. There are numerous known biases and shortcomings with the baseline SRC generation in Cahaba HAND including unaccounted for bathymetry volume, simplified Manning's roughness application, and terrain hydroconditioning artifacts. The following Cahaba SRC post-processing modules attempt to correct or compensate for some of these known issues.
 
 ### Estimating Bathymetry
 The 3DEP 10-meter terrain does not account for bathymetry because, in most instances, the elevation along streams reflects a water surface elevation at the time the DEM was captured, not the channel bottom. This means that the drainage elevation or 0 values in the HAND grid do not represent the elevation of the channel bottom. As a result, HAND-derived FIMs have a tendency to overestimate extent during smaller or moderate flood events. 
@@ -28,13 +28,15 @@ To further refine the characterization of in-channel vs. overbank hydraulic proc
     <em> Rating curve plot with bankfull stage identified (left) and calculated channel ratio curve using volume and hydraulic radius attributes (right).<em>
 </p>
 
+A known shortcoming with this approach is the use of a modeled recurrence flow dataset. The current default bankfull flow dataset from the NWM v2 retrospective simulation (1.5yr recurrence flow) has variable accuracy when it comes to representing the max flow that can be conveyed within the terrain defined channel geometry.
+
 * Inputs: csv file containing list of feature_ids and corresponding bankfull discharge in cubic meters per second (e.g. NWM recurrence flows)
 * Outputs: new SRC attributes including the channel vs. overbank ratio
 
 ### Variable/Composite Roughness
 Historically, Cahaba HAND has relied on a single Manning’s n (roughness) value that is applied to all stage values within a synthetic rating curve. This configuration forces the user to select a single roughness value that will perform best for a specific type of flood event (e.g. 100yr-500yr flood). Enhancements to the SRC workflow now allow for variable Manning’s n values in an effort to better represent in-channel vs. overbank roughness characterizations. The goal of this enhancement is to bolster the model skill for a wider envelope of flood magnitudes (e.g. action, minor, moderate, and major flood thresholds) rather than a single flood magnitude.
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69868854/139719328-1dbadc93-678e-4166-9a38-9dc4a363e583.png width="700">
+    <img src=https://user-images.githubusercontent.com/69868854/139719328-1dbadc93-678e-4166-9a38-9dc4a363e583.png width="500">
 </p>
 
 <p align="center">
