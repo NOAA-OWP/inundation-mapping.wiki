@@ -1,3 +1,5 @@
+The Cahaba HAND model uses synthetically derived rating curves to relate an input flow value to it's corresponding HAND stage value in order to derive spatial inundation outputs. Synthetic rating curves (SRC) are calculated using the HAND terrain data to compute channel/overbank geometry attributes that feed Manning's equation. Manning's equation is calculated at 0.5ft intervals to derive a reach-level SRC.
+
 ### Estimating Bathymetry
 The 3DEP 10-meter terrain does not account for bathymetry because, in most instances, the elevation along streams reflects a water surface elevation at the time the DEM was captured, not the channel bottom. This means that the drainage elevation or 0 values in the HAND grid do not represent the elevation of the channel bottom. As a result, HAND-derived FIMs have a tendency to overestimate extent during smaller or moderate flood events. 
 
@@ -13,6 +15,9 @@ To compensate for the limited availability of observed bathymetry elevation data
 
 There are numerous shortcomings with this approach, including but not limited to: variable accuracy in the linear regression models, uncertainty and inaccuracy within the bankfull topwidth lookup process in the synthetic rating curves, and errors related to flowline thalweg elevation conditioning (DEM "burn-in" notch --> artifact of the Cahaba HAND hydroconditioning process).
 
+* Inputs: csv file containing list of feature_ids and bankfull channel geometry attributes for topwidth and cross-section area
+* Outputs: new SRC attributes for cross-section area, hydraulic radius, and newly calculated discharge (recomputed Manning's equation)
+
 ### Bankfull Identification
 To further refine the characterization of in-channel vs. overbank hydraulic processes, it is essential to differentiate the channel geometry vs. the overbank/floodplain geometry. Therefore, we need to estimate the bankfull stage for each individual synthetic rating curve (SRC) produced by HAND. Bankfull discharge is defined as the flow that just fills the channel (reach-averaged channel in HAND) to the tops of the banks where additional flow would begin to inundate the overbank/floodplain area. We use a SRC post-processing module to perform a lookup process using a user provided bankfull discharge input file. Once bankfull stage (and corresponding geometry) are identified we calculate a channel vs. overbank ratio value using the HAND derived volume and hydraulic radius attributes.
 <p align="center">
@@ -27,7 +32,7 @@ To further refine the characterization of in-channel vs. overbank hydraulic proc
 * Outputs: new SRC attributes including the channel vs. overbank ratio
 
 ### Variable/Composite Roughness
-Historically, Cahaba HAND has relied on a single Manning’s n (roughness) value that is applied to all stage values within a synthetic rating curve. This configuration forces the user to select a single roughness value that will perform best for a specific type of flood event (e.g. 100yr-500yr flood). Enhancements to the SRC workflow now allow for variable Manning’s n values in an effort to better represent in-channel vs. overbank roughness characterizations. The goal of this enhancement is to bolster the model skill for a range of flood magnitudes (e.g. action, minor, moderate, and major flood thresholds) rather than a single flood magnitude.
+Historically, Cahaba HAND has relied on a single Manning’s n (roughness) value that is applied to all stage values within a synthetic rating curve. This configuration forces the user to select a single roughness value that will perform best for a specific type of flood event (e.g. 100yr-500yr flood). Enhancements to the SRC workflow now allow for variable Manning’s n values in an effort to better represent in-channel vs. overbank roughness characterizations. The goal of this enhancement is to bolster the model skill for a wider envelope of flood magnitudes (e.g. action, minor, moderate, and major flood thresholds) rather than a single flood magnitude.
 <p align="center">
     <img src=https://user-images.githubusercontent.com/69868854/139719328-1dbadc93-678e-4166-9a38-9dc4a363e583.png width="700">
 </p>
@@ -36,6 +41,8 @@ Historically, Cahaba HAND has relied on a single Manning’s n (roughness) value
     <em> Rating curve plot with single value roughness (blue) vs. composite roughness ranging from 0.06 to 0.11 (orange).<em>
 </p>
 
+A known shortcoming with this approach is the use of a global in-channel and overbank roughness value rather than physically based and spatially explicit characterizations (e.g. using a land class database to compute a composite roughness at each stage interval). Initial tests using more spatially explicit roughness calculations were unable to outperform the global composite roughness approach with the evaluation framework currently available.
+
 * Inputs: csv file containing list of feature_ids, in-channel roughness, and overbank roughness values
-* Outputs: new SRC attributes including composite roughness and Manning's equation calculated discharge
+* Outputs: new SRC attributes including composite roughness (Manning's n) and newly calculated discharge (recomputed Manning's equation)
 
