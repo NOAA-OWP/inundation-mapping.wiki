@@ -94,6 +94,7 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 `/inputs/bathymetry/`
 
 **Files:**
-Two options for input regression-based channel geometry bankfull estimates (channel topwidth, channel depth, and channel cross section area):
-* `BANKFULL_CONUS.txt`: Option 1: Wieczorek et al. (2018) bankfull geometry (derived with Bieger (2015) regression) [Original Data Source](https://www.sciencebase.gov/catalog/item/5669a8a4e4b08895842a1d4c)
-* `nwm_route_link_geom_BED.csv`: Option 2: NWM RouteLink bankfull geometry (derived with Blackburn-Lynch (2017) regression)
+Three options for input regression-based channel geometry bankfull estimates (channel topwidth, channel depth, and channel cross section area):
+* `BANKFULL_CONUS.txt`: Option 1 (Default): Bankfull geometry (NWC derived geometry using the bankfull discharge regression equations from [Bieger (2015)](https://onlinelibrary.wiley.com/doi/abs/10.1111/jawr.12282)) 
+* `BANKFULL_CONUS.txt`: Option 2: Wieczorek et al. (2018) bankfull geometry (derived with Bieger (2015) drainage area regression equations) [Original Data Source](https://www.sciencebase.gov/catalog/item/5669a8a4e4b08895842a1d4c)
+* `nwm_route_link_geom_BED.csv`: Option 3: NWM RouteLink bankfull geometry (derived with Blackburn-Lynch (2017) regression)
