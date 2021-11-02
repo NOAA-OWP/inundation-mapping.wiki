@@ -98,3 +98,15 @@ Three options for input regression-based channel geometry bankfull estimates (ch
 * `BANKFULL_CONUS.txt`: Option 1 (Default): Bankfull geometry (NWC derived geometry using the bankfull discharge regression equations from [Bieger (2015)](https://onlinelibrary.wiley.com/doi/abs/10.1111/jawr.12282)) 
 * `BANKFULL_CONUS.txt`: Option 2: Wieczorek et al. (2018) bankfull geometry (derived with Bieger (2015) drainage area regression equations) [Original Data Source](https://www.sciencebase.gov/catalog/item/5669a8a4e4b08895842a1d4c)
 * `nwm_route_link_geom_BED.csv`: Option 3: NWM RouteLink bankfull geometry (derived with Blackburn-Lynch (2017) regression)
+
+
+***
+
+## Synthetic Rating Curve Post-processing
+
+**Location:**
+`/inputs/rating_curve/`
+
+**Files:**
+* `/inputs/rating_curve/variable_roughness/mannings_global_06_011.csv`: Table of Manning's roughness values per NWM feature_id. Includes attributes: "channel_n" and "overbank_n". The current default file incorporates a value of 0.06 (in-channel) and 0.11 (max overbank) for all stream segments in the NWM domain.
+* `/inputs/rating_curve/variable_roughness/nwm_v2_0_recurr_1_5_cms.csv`: 1.5yr recurrence flow values for all NWM features - obtained from the [NWM v2.0 retrospective simulation](https://registry.opendata.aws/nwm-archive/).
