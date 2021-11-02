@@ -30,19 +30,7 @@ The Cahaba team has developed automated evaluation software to measure FIM perfo
 See [Evaluating HAND Performance](https://github.com/NOAA-OWP/cahaba/wiki/Evaluating-HAND-Performance) for more information.
 
 ### Estimating Bathymetry
-The 3DEP 10-meter terrain does not account for bathymetry because, in most instances, the elevation along streams reflects a water surface elevation at the time the DEM was captured, not the channel bottom. This means that the drainage elevation or 0 values in the HAND grid do not represent the elevation of the channel bottom. As a result, HAND-derived FIMs have a tendency to overestimate extent during smaller or moderate flood events. 
-
-<p align="center">
-    <img src=https://user-images.githubusercontent.com/69868854/132716994-1cce9d3b-bbcb-4e75-af0e-3d3f10b257b0.png width="600">
-</p>
-
-<p align="center">
-    <em> Channel cross section view with "missing" bathymetry.<em>
-</p>
-
-To compensate for the limited availability of observed bathymetry elevation data across the country, Cahaba uses a Bathymetry Adjusted Rating Curve (BARC) routine to estimate the unaccounted for cross sectional area in each flow line (mainstem configuration only). This routine relies on external estimates of bankfull geometry attributes for each flowline in the NWM/NHDPlus network. There are numerous published datasets that use linear regression models relating independent variables (e.g. drainage area) to the dependent variables of bankfull width, depth, and cross-sectional area. To date, the Cahaba team has tested two versions of regression-derived bankfull geometry: [Bieger et al. (2015)](https://onlinelibrary.wiley.com/doi/pdf/10.1111/jawr.12282) and [Blackburn-Lynch et al. (2017)](https://onlinelibrary.wiley.com/doi/abs/10.1111/1752-1688.12540). The BARC routine ingests these data, performs a lookup to identify the bankfull stage in the synthetic rating curve, and then calculates the difference between the regression-based cross-section area and the HAND-derived synthetic rating curve cross-section area value at each flowline. The resulting "missing" cross-section area is then added back into the synthetic rating curve and a new discharge value is calculated via Manning's equation.
-
-There are numerous shortcomings with this approach, including but not limited to: variable accuracy in the linear regression models, uncertainty and inaccuracy within the "bankfull" lookup process in the synthetic rating curves, and errors related to flowline thalweg pixel elevation "burn-in" (artifact of the Cahaba HAND hydroconditioning process).
+The 3DEP 10-meter terrain does not account for bathymetry because, in most instances, the elevation along streams reflects a water surface elevation at the time the DEM was captured, not the channel bottom. This means that the drainage elevation or 0 values in the HAND grid do not represent the elevation of the channel bottom. To compensate for the limited availability of observed bathymetry elevation data across the country, Cahaba uses a [Bathymetry Adjusted Rating Curve (BARC)](https://github.com/NOAA-OWP/cahaba/wiki/Synthetic-Rating-Curve-Enhancements#estimating-bathymetry) routine to estimate the unaccounted for channel volume for each stream segment (mainstem configuration only). 
 
 ### Versioning
 The Cahaba project adheres to [Semantic Versioning](https://semver.org/). Please refer to the [CHANGELOG](https://github.com/NOAA-OWP/cahaba/blob/dev/docs/CHANGELOG.md) for details on the latest changes. If downloading this software, we recommend getting the [latest official release](https://github.com/NOAA-OWP/cahaba/releases). 
