@@ -25,7 +25,9 @@ There are numerous shortcomings with this approach, including but not limited to
 * Outputs: new SRC attributes for cross-section area, hydraulic radius, and newly calculated discharge (recomputed Manning's equation)
 
 ### Bankfull Identification
-To further refine the characterization of in-channel vs. overbank hydraulic processes, it is essential to differentiate the channel geometry vs. the overbank/floodplain geometry. Therefore, we need to estimate the bankfull stage for each individual synthetic rating curve (SRC) produced by HAND. Bankfull discharge is defined as the flow that just fills the channel (reach-averaged channel in HAND) to the tops of the banks where additional flow would begin to inundate the overbank/floodplain area. The bankfull identification workflow performs the following: 
+To further refine the characterization of in-channel vs. overbank hydraulic processes, it is essential to differentiate the channel geometry vs. the overbank/floodplain geometry. Therefore, we need to estimate the bankfull stage for each individual synthetic rating curve (SRC) produced by HAND. Bankfull discharge is defined as the flow that just fills the channel (reach-averaged channel in HAND) to the tops of the banks where additional flow would begin to inundate the overbank/floodplain area.
+
+The bankfull identification workflow performs the following: 
 1. Ingests a user provided bankfull discharge input file (flow value per feature_id)
 2. Performs a lookup process to find the closest matching flow value in each SRC and attributes the located SRC flow entry as the bankfull stage
 3. Calculate a channel vs. overbank ratio value using the HAND derived volume and hydraulic radius attributes using the bankfull geometry identified in the previous step
@@ -43,7 +45,9 @@ A known shortcoming with this approach is the use of a modeled recurrence flow d
 * Outputs: new SRC attributes including the channel vs. overbank ratio
 
 ### Variable/Composite Roughness
-Historically, Cahaba has relied on a single Manning’s n (roughness) value that is applied to all stage values within a synthetic rating curve. This configuration forces the user to select a single roughness value that will perform best for a specific type of flood event (e.g. 100yr-500yr flood). Enhancements to the SRC workflow now allow for variable Manning’s n values in an effort to better represent in-channel vs. overbank roughness characterizations. The goal of this enhancement is to bolster the model skill for a wider envelope of flood magnitudes (e.g. action, minor, moderate, and major flood thresholds) rather than a single flood magnitude. The composite roughness workflow is as follows:
+Historically, Cahaba has relied on a single Manning’s n (roughness) value that is applied to all stage values within a synthetic rating curve. This configuration forces the user to select a single roughness value that will perform best for a specific type of flood event (e.g. 100yr-500yr flood). Enhancements to the SRC workflow now allow for variable Manning’s n values in an effort to better represent in-channel vs. overbank roughness characterizations. The goal of this enhancement is to bolster the model skill for a wider range of flood magnitudes (e.g. action, minor, moderate, and major flood thresholds) rather than optimize for a single flood magnitude.
+
+The composite roughness workflow is as follows:
 1. Ingest a user provided file containing channel and overbank roughness values for each NWM feature
 2. Calculate a composite roughness values for each SRC stage using the channel vs. overbank ratio calculated in the bankfull identification module
 3. Calculate discharge via Manning's equation with the new composite roughness value 
