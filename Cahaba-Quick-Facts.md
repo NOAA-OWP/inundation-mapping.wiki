@@ -32,6 +32,8 @@ See [Evaluating HAND Performance](https://github.com/NOAA-OWP/cahaba/wiki/Evalua
 ### Estimating Bathymetry
 The 3DEP 10-meter terrain does not account for bathymetry because, in most instances, the elevation along streams reflects a water surface elevation at the time the DEM was captured, not the channel bottom. This means that the drainage elevation or 0 values in the HAND grid do not represent the elevation of the channel bottom. To compensate for the limited availability of observed bathymetry elevation data across the country, Cahaba uses a [Bathymetry Adjusted Rating Curve (BARC)](https://github.com/NOAA-OWP/cahaba/wiki/Synthetic-Rating-Curve-Enhancements#estimating-bathymetry) routine to estimate the unaccounted for channel volume for each stream segment (mainstem configuration only). 
 
+See [Synthetic Rating Curves Enhancements](https://github.com/NOAA-OWP/cahaba/wiki/Synthetic-Rating-Curve-Enhancements) for more information.
+
 ### Versioning
 The Cahaba project adheres to [Semantic Versioning](https://semver.org/). Please refer to the [CHANGELOG](https://github.com/NOAA-OWP/cahaba/blob/dev/docs/CHANGELOG.md) for details on the latest changes. If downloading this software, we recommend getting the [latest official release](https://github.com/NOAA-OWP/cahaba/releases). 
 
