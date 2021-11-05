@@ -25,8 +25,7 @@ In hydroconditioning, DEMs are treated so that thalwegs elevations are forced to
 ## Opportunities for Improvement
 
 #### LiDAR Testing
-Future Cahaba work seeks to experiment with HAND production using LiDAR, where available. LiDAR testing will likely begin in late 2021 or early 2022.
-
+Future Cahaba work seeks to experiment with HAND production using LiDAR, where available.
 #### Code Optimization
 In general, the Cahaba codebase is modular and relatively computationally efficient. But there is always room for improvement. Furthermore, with an eye towards future LiDAR development, we expect that some of the existing Cahaba code will need to be refactored to handle the larger LiDAR datasets.
 
