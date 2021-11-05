@@ -11,12 +11,12 @@ The 10m currently used by Cahaba does not include a detailed representation of c
 #### Synthetic Rating Curves (SRCs)
 SRCs are used to interpolate a stage from a discharge value. There are several known shortcomings associated with the 10m HAND-derived SRCs, including a tendency to overpredict stage at low flows (see Lack of Channel Bathymetry Data). To combat this issue, there is an ongoing effort within Cahaba to estimate and represent bathymetry in the SRCs.
 
-#### Lack of Confidence in Channel/Floodplain Roughness (Manning N)
-Manning's Equation is used to convert modeled streamflow values into stage values, which are then applied to the HAND grid to yield a flood inundation map. This equation is very sensitive to Manning N, used most commonly as a value approximation of channel and floodplain roughness. Because roughness is dynamic across space and time, with features appearing and disappearing with increasing distance from the channel, and with seasonal changes in vegetation, it is very difficult to settle on a Manning N value that yields consistently good performance.
+#### Lack of Confidence in Channel/Floodplain Roughness (Manning's n)
+Manning's Equation is used to convert modeled streamflow values into stage values, which are then applied to the HAND grid to yield a flood inundation map. This equation is very sensitive to Manning's N, used most commonly as a value approximation of channel and floodplain roughness. Because roughness is dynamic across space and time, with features appearing and disappearing with increasing distance from the channel, and with seasonal changes in vegetation, it is very difficult to settle on a Manning's n value that yields consistently good performance.
 
-Some of the ongoing efforts to optimize Manning N include, but are not limited to:
-* A multi N approach, where different N values are used in different parts of the channel
-* Using Manning N values established by studies of landcover
+Some of the ongoing efforts to optimize Manning's n include, but are not limited to:
+* A multi n approach, where different N values are used in different parts of the channel
+* Using n values established by studies of landcover
 * Calibration using priori knowledge, observed FIM boundaries, or higher-fidelity models
 
 #### Thalweg "Notch" Resulting from Longitudinal Elevation Drops
