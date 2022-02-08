@@ -16,7 +16,7 @@ _**Standard Outputs in each hydroTable.csv**_
 | LakeID	| Unique identifier for lake water bodies (values = -999 represent a non-lake segment)	|  |
 | LENGTHKM	| Length of HydroID flowline (pixel-to-pixel calculated distance)	| kilometers |
 | ManningN	| Manning's roughness (authoritative value after any adjustments applied - see `barc_on`, `vmann_on`,  & `adjust_src_on`)	| unitless |
-| NextDownID	| Common identifier of the next downstream NWM Flowline (feature_id)	|  |
+| NextDownID	| Common identifier of the next downstream flowline (HydroID)	|  |
 | Number of Cells	| Number of HAND cells inundated at a given stage	|  |
 | order_	| Strahler stream order value (obtained from USGS NHD Flowline attributes)	|  |
 | SLOPE	| Channel thalweg longitudinal slope	| unitless |
