@@ -31,7 +31,7 @@ This file contains HAND-derived variables describing the channel/overbank geomet
 | TopWidth (m)	| Reach averaged width of the water surface (inundated area / stream length)	| meters |
 | vmann_on	| Boolean identifying if variable/composite roughness is applied (True=applied; False=not applied)	|  |
 | Volume (m3)	| Water-occupied volume (modified if barc_on or vmann_on = True)	| cubic meters |
-| WetArea (m2)	| Water-occupied cross-section area (reach-averaged) (modified if barc_on or vmann_on = True)	| square meters |
+| WetArea (m2)	| Water-occupied cross-section area (reach-averaged) (modified if `barc_on` or `vmann_on` = True)	| square meters |
 | WettedPerimeter (m)	| Water-occupied wetted perimeter (reach-averaged)	| meters |
 
 ### demDerived_reaches_split_filtered_addedAttributes_crosswalked.gpkg
