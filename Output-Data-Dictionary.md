@@ -1,4 +1,4 @@
-This page contains descriptions of the NWC Inundation Mapping output data. This page will be updated over time as the Cahaba codebase evolves.
+This page contains descriptions of the primary output data from the NWC Inundation Mapping codebase. This page will be updated over time as the codebase evolves.
 
 ### hydroTable.csv
 This file contains HAND-derived variables describing the channel/overbank geometry and corresponding synthetic rating curve attributes for each flowline.
