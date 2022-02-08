@@ -1,4 +1,4 @@
-This page contains descriptions of the Cahaba input data. This page will be updated over time as the Cahaba codebase evolves.
+This page contains descriptions of the Inundation Mapping input data. This page will be updated over time as the Inundation Mapping codebase evolves.
 
 ## National Water Model (NWM) Hydrofabric
 
@@ -10,7 +10,7 @@ This page contains descriptions of the Cahaba input data. This page will be upda
 * `nwm_flows.gpkg`: NWM v2.1 flowlines, converted to geopackage, with added attribute `mainstem` to define mainstem* segments.
 * `nwm_lakes.gpkg`: NWM v2.1 lakes, converted to geopackage.
 
-*Cahaba defines mainstem as the catchments and segments that are downstream of official River Forecast Center (FRC) forecasting locations.
+*Inundation Mapping defines mainstem as the catchments and segments that are downstream of official River Forecast Center (FRC) forecasting locations.
 ***
 
 ## National Hydrologic Dataset Plus High Resolution (NHDPlus HR) Elevation Rasters
