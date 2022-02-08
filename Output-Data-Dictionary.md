@@ -46,23 +46,35 @@ _**Synthetic Rating Curve Post-processing (Additional Output Variables included 
 | orig_WetArea (m2)	| Original water-occupied cross-section area (reach-averaged) (prior to rating curve modifications)	| square meters |
 | vmann_on	| Boolean identifying if variable/composite roughness is applied (True=applied; False=not applied)	|  |
 
+***
+
 ### demDerived_reaches_split_filtered_addedAttributes_crosswalked.gpkg
 Multiline layer containing DEM-derived stream segments with crosswalked NWM feature_id attribute
 
 ### gw_catchments_reaches_filtered_addedAttributes_crosswalked.gpkg
 Multipolygon layer containing a catchment polygon for each HydroID stream segment with crosswalked NWM feature_id attribute
 
+***
+
 ### rem_zeroed_masked.tif
 Relative elevation model raster with pixel values representing the height above nearest drainage (Note: negative values removed and masked to the HUC boundary)
+
+***
 
 ### gw_catchments_reaches_filtered_addedAttributes.tif
 Multipolygon layer containing a catchment polygon for each HydroID stream segment
 
+***
+
 ### demDerived_reaches_split_points.gpkg
 Multipoint layer identifying point locations where stream segments are split based on lake boundaries and input threshold distance.
 
+***
+
 ### dem_thalwegCond.tif
 Hydro-conditioned digital elevation model raster (i.e. includes pit removal, levee burn-in, thalweg elevation conditioning, etc.)
+
+***
 
 ### flowdir_d8_burned_filled.tif
 Raster of flow direction from each grid cell to one of its adjacent or diagonal neighbors (D8), calculated using the direction of steepest descent.
