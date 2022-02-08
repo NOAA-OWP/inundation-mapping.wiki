@@ -1,4 +1,4 @@
-The Cahaba repository includes functionality to evaluate the performance of HAND-derived FIMs using benchmark data derived from comparisons against FEMA BLE, USGS, and NWS models. This page describes the basic evaluation methodology used in the Cahaba evaluation software.
+The Inundation Mapping repository includes functionality to evaluate the performance of HAND-derived FIMs using benchmark data derived from comparisons against FEMA BLE, USGS, and NWS models. This page describes the basic evaluation methodology used in the Inundation Mapping evaluation software.
 
 # Background
 
@@ -21,8 +21,8 @@ Multiple methods exist for the evaluation of FIMs. Some of these methods include
 4) Comparison of rating curves between FIM model and benchmark models of a known quality.
 
 
-# Cahaba Implementation (Alpha Test)
-While a full-scale evaluation effort using all of the aforementioned benchmark datasets and analysis methods is possible, the Cahaba repository currently supports Benchmark Data option 4 and Analysis Method 1, i.e. a spatial comparison between modeled FIM and model-based benchmark data. **In Cahaba, this spatial analysis is called the Alpha Test.**
+# Inundation Mapping Implementation (Alpha Test)
+While a full-scale evaluation effort using all of the aforementioned benchmark datasets and analysis methods is possible, the Inundation Mapping  repository currently supports Benchmark Data option 4 and Analysis Method 1, i.e. a spatial comparison between modeled FIM and model-based benchmark data. **In Inundation Mapping, this spatial analysis is called the Alpha Test.**
 ## Selected Benchmark Data
 
 ### FEMA BLE
