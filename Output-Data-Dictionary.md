@@ -1,4 +1,4 @@
-This page contains descriptions of the Cahaba output data. This page will be updated over time as the Cahaba codebase evolves.
+This page contains descriptions of the NWC Inundation Mapping output data. This page will be updated over time as the Cahaba codebase evolves.
 
 ### hydroTable.csv
 This file contains HAND-derived variables describing the channel/overbank geometry and corresponding synthetic rating curve attributes for each flowline.
@@ -99,7 +99,7 @@ Relative elevation model raster with pixel values representing the height above 
 ***
 
 ### gw_catchments_reaches_filtered_addedAttributes.tif
-Multipolygon layer containing a catchment polygon for each HydroID stream segment
+Raster with pixel values representing the catchment HydroID value
 
 ***
 
