@@ -71,9 +71,9 @@ The `Inundation Mapping` SRC optimization processes modifies the default HAND-de
 
 ### USGS Rating Curve Data
 The United States Geological Survey maintains a [database of rating cuves](https://waterdata.usgs.gov/nwis) (stage vs. discharge) for 9,000+ gage locations across the country. These site-specific rating curves,based on measurements and observations, can be used to improve the accuracy of the default HAND synthetic rating curves. We have developed a workflow to link the database of USGS rating curves with the `Inundation Mapping` HAND attributes (i.e. crosswalk USGS gage locations to the corresponding FIM HydroID catchment and HAND value). The following steps summarize this workflow:
-1. Read in USGS rating curve database from csv and convert water surface elevation (NAVD88 elevation in feet) to elevation in meters
-2. Read in the aggregate USGS elevation crosswalk table from the HUC fim directory (csv files produced in `usgs_gage_crosswalk.py`) - this contains the DEM elevation for the thalweg pixel nearest to the USGS gage location
-3. Calculate HAND elevation value for each gage location (NAVD88 elevation - DEM elevation at the channel thalweg)
+1. Read in USGS rating curve dataset from csv (created by `tools/rating_curve_get_usgs_curves.py`) and convert water surface elevation (NAVD88 elevation) from feet to meters
+2. Read in the aggregate USGS elevation crosswalk table from the HUC fim directory (csv files produced in `src/usgs_gage_crosswalk.py`) - this contains the DEM elevation for the thalweg pixel nearest to the USGS gage location
+3. Calculate the HAND value at each USGS gage location using the USGS WSE values (USGS HAND = USGS water surface elevation - DEM elevation at the channel thalweg)
 4. Ingest the NWM recurrence flows csv file (2yr, 5yr, 10yr, 25yr, 50yr and 100yr intervals) and convert discharge from cms to cfs
 5. Perform a lookup to find the closest matching SRC discharge value to each NWM recurrence flow values
 6. Create a pandas dataframe with crosswalked USGS flow and NWM recurrence flow and assign metadata attributes
@@ -116,7 +116,7 @@ Upon generating the crosswalked rating curve dataframe, the SRC adjustments (mod
 </p>
 
 ### Adjusting the Synthetic Rating Curves
-After creating the dataframe of benchmark water surface elevation and associated discharge, the SRCs are recomputed using the workflow below. The current approach to adjusting SRCs relies on a newly calculated roughness coefficient.
+After creating the dataframe of benchmark water surface elevation and associated discharge, the SRCs are recomputed using the workflow below. The current approach to adjusting SRCs relies on a newly calculated roughness coefficient. Note that the adjusted roughness value is a constant value (constant for all stage values within a given hydroID SRC), and the adjusted value replaces any previous roughness values stored in the `hydroTable.csv`.
 
 Workflow:
 1. Read in each HUC `hydroTable.csv`
