@@ -205,3 +205,56 @@ There were a number of AHPS sites that had inundation studies performed (both US
 2. Missing HAND or crosswalk errors
 3. Some USGS studies spanned multiple AHPS sites with multiple flows specified at a site
 4. Entirely within a waterbody (no FIM mapping)
+
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-c1f943a0-7fff-ce70-49ce-c67dbb16a4db"><div dir="ltr" style="margin-left:-54pt;" align="left">
+
+As reported | Full Name | Plain English | Formula | Also Known As
+-- | -- | -- | -- | --
+true_negatives_count | true_negatives_count | # cells classified as true negative | ∑ TN | Correct Negatives
+false_negatives_count | false_negatives_count | # cells classified as false negative | ∑ FN | Misses
+true_positives_count | true_positives_count | # cells classified as true positive | ∑ TP | Hits
+false_positives_count | false_positives_count | # cells classified as false positive | ∑ FP | False Alarm
+contingency_tot_count | contingency_tot_count | total number of cells classified | TP + FP + TN + FN |  
+cell_area_m2 | cell_area_m2 | Area of cell (m2) | Xres * Yres |  
+TP_area_km2 | True Positive Area (km2) | Total area that is True Positive (in km2) | TP * area of cell |  
+FP_area_km2 | False Positive Area (km2) | Total area that is False Positive (in km2) | FP * area of cell |  
+TN_area_km2 | True Negative Area (km2) | Total area that is True Negative (in km2) | TN * area of cell |  
+FN_area_km2 | False Negative Area (km2) | Total area that is False Negative (in km2) | FN * area of cell |  
+contingency_tot_area_km2 | Contingency Table Total Area (km2) | Total area classified by contingency table (in km2) | TParea + FParea + TNarea + FNarea |  
+predPositive_area_km2 | Predicted Positive Area (km2) | Area that is modeled as wet | TP + FP |  
+predNegative_area_km2 | Predicted Negative Area (km2) | Area that is modeled as dry | TN + FN |  
+obsPositive_area_km2 | Observed Positive Area (km2) | Observed area that is wet | TP + FN |  
+obsNegative_area_km2 | Observed Negative Area (km2) | Observed area that is dry | TN + FP |  
+positiveDiff_area_km2 | Positive Difference Area (km2) | Difference Predicted Positive area and Observed Positive area | predPositive - obsPositive |  
+CSI | Critical Success Index | How well do predicted wet areas correspond to observed wet areas? | TP / (TP + FP + FN) |  
+FAR | False Alarm Ratio | What fraction of predicted wet areas actually did not occur | FP / (TP + FP) = FP / predPositive | Not to be confused with False alarm rate
+TPR | True Positive Rate | What fraction of observed wet areas were correctly predicted | TP / (TP + FN) =TP / obsPositive | Probability of Detection (POD), Hit Rate, Correct %, Recall
+TNR | True Negative Rate | What fraction of observed dry areas were correctly predicted | TN / (TN + FP) = TN / obsNegative |  
+PPV | Positive Predictive Values | What fraction of predicted wet areas actually occurred | TP / (TP + FP) = TP / predPositive | Precision
+NPV | Negative Predictive Values | What fraction of predicted dry areas actually occurred | TN / (TN + FN) = TN / predNegative |  
+ACC | Accuracy | What fraction of the total area was correctly predicted | (TP + TN) / (TP+FP+TN+FN) = (TP + TN) / (Total) |  
+Bal_ACC | Balanced Accuracy | Average of TPR and TNR | mean (TPR, TNR) |  
+MCC | Matthews Correlation Coefficient | Correlation coefficient between predicted dataset and observed dataset. Higher correlation between predicted and observed = higher MCC scores | (TP*TN - FP*FN)/square_root((TP+FP)*(TP+FN)*(TN+FP)*(TN+FN)) | Phi Coefficient
+EQUITABLE_THREAT_SCORE | Equitable Threat Score | How well did the predicted wet areas correspond to the observed wet areas (accounting for hits due to chance) | (TP - a_ref) / (TP - a_ref + FP + FN)where: a_ref = ((TP + FP)*(TP + FN)) / (TN+FN+TP+FP) | GilbertSkill Score
+PREVALENCE | Prevalence | What fraction of the total area was observed to be wet | (TP + FN) / (TP + FP + TN + FN) = obsPositive / Total |  
+BIAS | Bias | Ratio of predicted wet area to observed wet area. Neglects accuracy. | (TP + FP) / (TP + FN) = predPositive / obsPositive | Area Ratio, Frequency Bias
+F1_SCORE | F1 Score | Harmonic mean of TPR and PPV (TPR and PPV have to be high to have high F1) | (2*TP) / (2*TP + FP + FN) |  
+TP_perc | True Positive Percent |   |   |  
+FP_perc | False Positive Percent |   |   |  
+TN_perc | True Negative Percent |   |   |  
+FN_perc | False Negative Percent |   |   |  
+predPositive_perc | Predicted Positive Percent |   |   |  
+predNegative_perc | Predicted Negative Percent |   |   |  
+obsPositive_perc | Observed Positive Percent |   |   |  
+obsNegative_perc | Observed Negative Percent |   |   |  
+positiveDiff_perc | Positive Difference Percent |   |   |  
+masked_count | Masked Count | # cells excluded from domain due to masking (e.g. Lakes) | ∑ masked | CONTINGENCY TABLE DEVELOPED AFTER MASKED AREAS REMOVED
+masked_perc | Masked Percent | Percent of total domain that is masked (e.g. Lakes) | 100*(Masked / (TP+FN+FP+TN+Masked))
+masked_area_km2 | Masked Area (km2) | area of masked cells (e.g. Lakes) | Masked * area of cell
+
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
