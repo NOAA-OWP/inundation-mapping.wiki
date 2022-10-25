@@ -10,14 +10,6 @@ FIM4 supports a single configuration built from “Generalized Main Stem” (GMS
 The development of FIM4 is a workaround for a well-documented issue observed in the FIM3 HAND grid, where generated FIMs failed to perform across HUC8 boundaries.
 
 
-<p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132707878-fd9145d2-b837-4c7b-89ea-4f9191c42bff.png width="600">
-</p>
-
-<p align="center">
-    <em> Example of MS (left) and FR (right) configurations for HUC 12090301.<em>
-</p>
-
 ### Source Data
 Inundation Mapping data sources include the NHDPlus HR, the National Water Model (NWM), the Advanced Hydrologic Prediction Service (AHPS), the National Levee Database (NLD), the USGS Watershed Boundary Dataset (WBD), and other ancillary datasets.
 
