@@ -5,9 +5,10 @@ Inundation Mapping is currently configured to perform processing at a spatial re
 Inundation Mapping performs its processing at the HUC8 scale. All posted Inundation Mapping outputs and model evaluation metrics are generated at the HUC8 scale. HAND and SRC outputs are in meters.
 
 ### Extent Configurations
-Inundation Mapping supports "full-resolution" (FR) and "mainstem" (MS) configurations. The FR configuration mostly aligns with the National Water Model stream network. The MS configuration mostly aligns with the National Water Model stream segments downstream of official Advanced Hydrologic Prediction Service (AHPS) sites.
+FIM4 supports a single configuration built from “Generalized Main Stem” (GMS) and “Branch Zero” (BZ) composite. The FR configuration mostly aligns with the National Water Model stream network. The MS configuration mostly aligns with the National Water Model stream segments downstream of official Advanced Hydrologic Prediction Service (AHPS) sites.
 
-The development of multiple configurations is a workaround for a well-documented issue observed in a FR-only HAND grid, where generated FIMs tend to underpredict inundation in main-stem rivers. This specific type of underprediction results from FIM restriction at HAND catchment boundaries.
+The development of FIM4 is a workaround for a well-documented issue observed in the FIM3 HAND grid, where generated FIMs failed to perform across HUC8 boundaries.
+
 
 <p align="center">
     <img src=https://user-images.githubusercontent.com/69594899/132707878-fd9145d2-b837-4c7b-89ea-4f9191c42bff.png width="600">
