@@ -61,6 +61,10 @@ Completed in 2016, these maps are a critical resource to help citizens, emergenc
 The IFC developed floodplain maps show the probability, extent, and depth of flooding for every Iowa stream draining more than one square mile. The maps are freely accessible through the [Iowa Flood Information System](http://ifis.iowafloodcenter.org/ifis).
 
 
+### RAS2FIM
+The primary goal of the Hydrologic Engineering Center (CEIWR-HEC) is to support the nation in its water resources management responsibilities. As such the U.S. Army Corps of Engineers produces the [River Analysis System (HEC-RAS) ](https://www.hec.usace.army.mil/software/hec-ras/). FIM4 inundation-mapping utilizes these source data via the [RAS2FIM](https://github.com/NOAA-OWP/ras2fim/) repository. 
+
+
 ## Analysis
 
 An area-based comparison is employed using a contingency table approach.
