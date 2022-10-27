@@ -15,11 +15,12 @@ The GMS selection routine takes place in the file [derive_level_paths.py](https:
 Branch Zero is created alongside GMS and can be used to supplement the output of GMS.
 
 <p align="center">
-    <img src=https://drive.google.com/file/d/1M0nE_Dqtq8_zKN32tVuq4HdxLscJtrv9/view?usp=sharing width="650">
+    <img src=https://drive.google.com/file/d/1M0nE_Dqtq8_zKN32tVuq4HdxLscJtrv9 width="650">
 </p>
 
 <p align="center">
     <em>Figure 1: Visualization of the change in coverage between GMS and BZ.  <em>
 </p>
+
 
 
