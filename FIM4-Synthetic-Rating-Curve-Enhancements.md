@@ -18,9 +18,6 @@ Two difficulties arise when attempting to apply variable roughness coefficients 
      * The `Inundation Mapping` SRC optimization processes modifies the default HAND-derived synthetic rating curves by recomputing the Manning’s roughness coefficient at discrete locations. This process requires “benchmark” or “truth” data such as measured rating curves or point data indicating flood inundation extents. The goal of this process is to adjust the SRC discharge-stage pairs to more closely align with the input observations, thus yielding more accurate interpolations of stage with a given discharge value and ultimately more accurate inundation mapping
 
 
-## Adjusting/Optimizing SRC Roughness Coefficient
-
-
 ### USGS Rating Curve Data
 The United States Geological Survey maintains a [database of rating cuves](https://waterdata.usgs.gov/nwis) (stage vs. discharge) for 9,000+ gage locations across the country. These site-specific rating curves, based on measurements and observations, can be used to improve the accuracy of the default HAND synthetic rating curves. We have developed a workflow to link the database of USGS rating curves with the `Inundation Mapping` HAND attributes (i.e. crosswalk USGS gage locations to the corresponding FIM HydroID catchment and HAND value). The following steps summarize the workflow applied in `src/src_adjust_usgs_rating.py`:
 1. Read in USGS rating curve dataset from csv (created by `tools/rating_curve_get_usgs_curves.py`) and convert water surface elevation (NAVD88 elevation) from feet to meters
