@@ -5,7 +5,7 @@ Inundation Mapping code is consistently being changed and upgraded. The current 
 
 The Inundation Mapping repository includes functionality to evaluate the performance of HAND-derived FIMs using benchmark data derived from comparisons against FEMA BLE, USGS, RAS2FIM, IFC, and NWS models. This page describes the basic evaluation methodology used in the Inundation Mapping evaluation software.
 
-## Generalized Main Steam (GMS)
+## Generalized Main Stem (GMS)
 
 The GMS configuration derives Level Path Branches via an algorithm the starts at the highest stream order, concatenating back to the 3, and calling that collection a branch. A detailed explanation from the Authors can be found [here.](https://ui.adsabs.harvard.edu/abs/2021AGUFM.H55U0980A/abstract)
 The GMS selection routine takes place in the file [derive_level_paths.py](https://github.com/NOAA-OWP/inundation-mapping/blob/dev/src/gms/derive_level_paths.py)
