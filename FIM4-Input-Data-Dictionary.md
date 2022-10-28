@@ -55,11 +55,8 @@ Files are stored by HUC2s (Hydrologic Unit Code 2) in the following structure, w
 **Location:** `/inputs/huc_lists`
 
 **Files:**
-* `included_huc4.list`: A list of HUC4s allowed for processing.
-* `included_huc6_ms.list`: A list of HUC6s allowed for processing in the mainstem (MS) configuration.
-* `included_huc6.list`: A list of HUC6s allowed for processing in the full-resolution (FR) configuration.
-* `included_huc8_ms.list`: A list of HUC8s allowed for processing in the mainstem (MS) configuration.
-* `included_huc8.list`: A list of HUC8s allowed for processing in the full-resolution (FR) configuration.
+* `included_huc8.list`: A list of HUC8s allowed for processing.
+* Ability to create unique huc list, store in same folder as workflow is inflexible on file location.
 
 ***
 
