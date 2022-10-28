@@ -9,12 +9,12 @@ Though the Manning's Roughness Coefficient does not represent real world frictio
 Two difficulties arise when attempting to apply variable roughness coefficients to in-bank and out-of-bank flow. Those two problems as such:
 
 * First problem is where to assign the break point between in-bank and out-of-bank.
-* Keep in mind the only river channel data available to the model is 10-m surface elevation data, which does not elucidate the river bed geometry (bathymetry).
-* A method for correct "bankfull identification" is ongoing and underway.
+     * Keep in mind the only river channel data available to the model is 10-m surface elevation data, which does not elucidate the river bed geometry (bathymetry).
+     * A method for correct "bankfull identification" is ongoing and underway.
 
 * The second problem is the actual assignment of variable roughness values, and how to incorporate that into the workflow. 
-* Several techniques have been tried, and while good, currently none are release ready.
-* Development of Variable Roughness Coefficient is ongoing and underway.
+     * Several techniques have been tried, and while good, currently none are release ready.
+     * Development of Variable Roughness Coefficient is ongoing and underway.
 
 
 ## Variable/Composite Roughness
