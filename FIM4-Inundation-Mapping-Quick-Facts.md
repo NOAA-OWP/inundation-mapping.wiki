@@ -4,11 +4,9 @@ Inundation Mapping is currently configured to perform processing at a spatial re
 ### Processing Units
 Inundation Mapping performs its processing at the HUC8 scale. All posted Inundation Mapping outputs and model evaluation metrics are generated at the HUC8 scale. HAND and SRC outputs are in meters.
 
-### Extent Configurations
-FIM4 supports a single configuration built from “Generalized Main Stem” (GMS) and “Branch Zero” (BZ) composite. The FR configuration mostly aligns with the National Water Model stream network. The MS configuration mostly aligns with the National Water Model stream segments downstream of official Advanced Hydrologic Prediction Service (AHPS) sites.
-
+### GMS Routine
+FIM4 supports a single configuration built from “Generalized Main Stem” (GMS) and “Branch Zero” (BZ) composite. The FR configuration mostly aligns with the National Water Model stream network. GMS is a technique to generate multiple hand models for a single watershed, and allows for layered inundation with consistent coverage increase.
 The development of FIM4 is a workaround for a well-documented issue observed in the FIM3 HAND grid, where generated FIMs failed to perform across HUC8 boundaries.
-
 
 ### Source Data
 Inundation Mapping data sources include the NHDPlus HR, the National Water Model (NWM), the Advanced Hydrologic Prediction Service (AHPS), the National Levee Database (NLD), the USGS Watershed Boundary Dataset (WBD), and other ancillary datasets.
