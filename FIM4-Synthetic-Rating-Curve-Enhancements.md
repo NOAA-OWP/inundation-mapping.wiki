@@ -3,24 +3,19 @@ In order to derive spatially-explicit inundation outputs, Inundation Mapping use
 There are numerous known biases and shortcomings with the baseline SRC generation in Inundation Mapping including unaccounted for bathymetry volume, simplified Manning's roughness application, and terrain hydroconditioning artifacts. The following Inundation Mapping SRC post-processing modules attempt to correct or compensate for some of these known issues.
 
 ## Bankfull Identification
-To further refine the characterization of in-channel vs. overbank hydraulic processes, it is essential to differentiate the channel geometry vs. the overbank/floodplain geometry. Therefore, we need to estimate the bankfull stage for each individual synthetic rating curve (SRC) produced by HAND. Bankfull discharge is defined as the flow that just fills the channel (reach-averaged channel in HAND) to the tops of the banks where additional flow would begin to inundate the overbank/floodplain area.
+There are many complex problems that arise when attempting to implement the HAND FIM Inundation Process against real world data. The inundation mapping process is not a hydrologic model, rather it is a data driven real time forecast dialed to previous flood events. This means that while the inundation process uses geo-morphological and flow data, it is not the goal of the inundation team to develop a hydrologic model that incorporates real values for Manning's Roughness Coefficient. The Manning's Roughness Coefficient is used rather as a dial to calibrate the HAND FIM predicted stage against truth data.
+Though the Manning's Roughness Coefficient does not represent real world friction in the FIM model, it has been shown that assigning different Manning's Roughness Coefficient to both flow through a river channel and flow "out of banks".
 
-The bankfull identification workflow performs the following: 
-1. Ingests a user provided bankfull discharge input file (flow value per feature_id)
-2. Performs a lookup process to find the closest matching flow value in each SRC and attributes the located SRC flow entry as the bankfull stage
-3. Calculate a channel vs. overbank ratio value using the HAND derived volume and hydraulic radius attributes using the bankfull geometry identified in the previous step
-<p align="center">
-    <img src=https://user-images.githubusercontent.com/69868854/139682433-fec474ab-d947-4e41-b56d-8d61fd0a8094.png width="700">
-</p>
+Two difficulties arise when attempting to apply variable roughness coefficients to in-bank and out-of-bank flow. Those two problems as such:
 
-<p align="center">
-    <em> Rating curve plot with bankfull stage identified (left) and calculated channel ratio curve using volume and hydraulic radius attributes (right).<em>
-</p>
+* First problem is where to assign the break point between in-bank and out-of-bank.
+* Keep in mind the only river channel data available to the model is 10-m surface elevation data, which does not elucidate the river bed geometry (bathymetry).
+* A method for correct "bankfull identification" is ongoing and underway.
 
-A known shortcoming with this approach is the use of a modeled recurrence flow dataset. The current default bankfull flow dataset from the NWM v2 retrospective simulation (1.5yr recurrence flow) has variable accuracy when it comes to representing the max flow that can be conveyed within the terrain defined channel geometry.
+* The second problem is the actual assignment of variable roughness values, and how to incorporate that into the workflow. 
+* Several techniques have been tried, and while good, currently none are release ready.
+* Development of Variable Roughness Coefficient is ongoing and underway.
 
-* Inputs: csv file containing list of feature_ids and corresponding bankfull discharge in cubic meters per second (e.g. NWM recurrence flows)
-* Outputs: new SRC attributes including the channel vs. overbank ratio
 
 ## Variable/Composite Roughness
 Historically, Inundation Mapping has relied on a single Manning’s n (roughness) value that is applied to all stage values within a synthetic rating curve. This configuration forces the user to select a single roughness value that will perform best for a specific type of flood event (e.g. 100yr-500yr flood). Enhancements to the SRC workflow now allow for variable Manning’s n values in an effort to better represent in-channel vs. overbank roughness characterizations. The goal of this enhancement is to bolster the model skill for a wider range of flood magnitudes (e.g. action, minor, moderate, and major flood thresholds) rather than optimize for a single flood magnitude.
