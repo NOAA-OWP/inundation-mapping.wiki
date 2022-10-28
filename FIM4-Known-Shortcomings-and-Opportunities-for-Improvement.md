@@ -2,9 +2,6 @@ This page lists some, but not all, of the known issues and opportunities for HAN
 
 ## Known Shortcomings
 
-#### Inability of HAND-Derived FIMs to Overtop Catchment Boundaries
-This issue is being addressed by another NWC project (Disaster Supplemental), which seeks to use a Generalized Mainstem Solution (GMS). GMS is similar to the multi-extent configuration used in Inundation Mapping, but with added complexity. This project is a fork of the Inundation Mapping repository and is named [fim_4](https://github.com/NOAA-OWP/fim_4). The GMS solution is expected to be integrated into Inundation Mapping in early 2022.
-
 #### Lack of Channel Bathymetry Data
 The 10m currently used by Inundation Mapping does not include a detailed representation of channel bathymetry. When the 10m DEMs were collected, the sensors  could not penetrate the surface water and image the channel bottom. As a result, the water surface elevation at the time of the DEM's collection constitute the elevation values within rivers. This lack of channel bathymetry information often results in an overprediction of flooding by HAND-derived inundation maps, and is most pronounced at lower flows.
 
