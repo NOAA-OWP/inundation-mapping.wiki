@@ -106,4 +106,4 @@ Three options for input regression-based channel geometry bankfull estimates (ch
 
 **Files:**
 * `/inputs/rating_curve/variable_roughness/mannings_global_06_011.csv`: Table of Manning's roughness values per NWM feature_id. Includes attributes: "channel_n" and "overbank_n". The current default file incorporates a value of 0.06 (in-channel) and 0.11 (max overbank) when computing a composite roughness curve for each stream segment in the NWM domain.
-* `/inputs/rating_curve/variable_roughness/nwm_v2_0_recurr_1_5_cms.csv`: 1.5yr recurrence flow values for all NWM features - obtained from the [NWM v2.0 retrospective simulation](https://registry.opendata.aws/nwm-archive/).
+* `/inputs/rating_curve/variable_roughness/nwm_v2_0_recurr_1_5_cms.csv`: 1.5yr recurrence flow values for all NWM features - obtained from the [NWM v2.1 retrospective simulation](https://registry.opendata.aws/nwm-archive/).
