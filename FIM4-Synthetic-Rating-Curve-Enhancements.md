@@ -6,7 +6,7 @@ There are numerous known biases and shortcomings with the baseline SRC generatio
 There are many complex problems that arise when attempting to implement the HAND FIM Inundation Process against real world data. The inundation mapping process is not a hydrologic model, rather it is a data driven real time forecast dialed to previous flood events. This means that while the inundation process uses geo-morphological and flow data, it is not the goal of the inundation team to develop a hydrologic model that incorporates real values for Manning's Roughness Coefficient. The Manning's Roughness Coefficient is used rather as a dial to calibrate the HAND FIM predicted stage against truth data.
 Though the Manning's Roughness Coefficient does not represent real world friction in the FIM model, it has been shown that assigning different Manning's Roughness Coefficient to both flow through a river channel and flow "out of banks" enhances HAND FIM performance. 
 
-Two difficulties arise when attempting to apply variable roughness coefficients to in-bank and out-of-bank flow. Those two problems as such:
+Two difficulties arise when attempting to apply variable roughness coefficients to in-bank and out-of-bank flow. Those two problems are as such:
 
 * First problem is where to assign the break point between in-bank and out-of-bank.
      * Keep in mind the only river channel data available to the model is 10-m surface elevation data, which does not elucidate the river bed geometry (bathymetry).
