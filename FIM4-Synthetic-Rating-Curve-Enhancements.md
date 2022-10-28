@@ -15,30 +15,11 @@ Two difficulties arise when attempting to apply variable roughness coefficients 
 * The second problem is the actual assignment of variable roughness values, and how to incorporate that into the workflow. 
      * Several techniques have been tried, and while good, currently none are release ready.
      * Development of Variable Roughness Coefficient is ongoing and underway.
+     * The `Inundation Mapping` SRC optimization processes modifies the default HAND-derived synthetic rating curves by recomputing the Manning’s roughness coefficient at discrete locations. This process requires “benchmark” or “truth” data such as measured rating curves or point data indicating flood inundation extents. The goal of this process is to adjust the SRC discharge-stage pairs to more closely align with the input observations, thus yielding more accurate interpolations of stage with a given discharge value and ultimately more accurate inundation mapping
 
-
-## Variable/Composite Roughness
-Historically, Inundation Mapping has relied on a single Manning’s n (roughness) value that is applied to all stage values within a synthetic rating curve. This configuration forces the user to select a single roughness value that will perform best for a specific type of flood event (e.g. 100yr-500yr flood). Enhancements to the SRC workflow now allow for variable Manning’s n values in an effort to better represent in-channel vs. overbank roughness characterizations. The goal of this enhancement is to bolster the model skill for a wider range of flood magnitudes (e.g. action, minor, moderate, and major flood thresholds) rather than optimize for a single flood magnitude.
-
-The composite roughness workflow is as follows:
-1. Ingest a user provided file containing channel and overbank roughness values for each NWM feature
-2. Calculate a composite roughness values for each SRC stage using the channel vs. overbank ratio calculated in the bankfull identification module
-3. Calculate discharge via Manning's equation with the new composite roughness value 
-<p align="center">
-    <img src=https://user-images.githubusercontent.com/69868854/139719328-1dbadc93-678e-4166-9a38-9dc4a363e583.png width="500">
-</p>
-
-<p align="center">
-    <em> Rating curve plot with single value roughness (blue) vs. composite roughness ranging from 0.06 to 0.11 (orange).<em>
-</p>
-
-A known shortcoming with this approach is the use of a global in-channel and overbank roughness value rather than physically based and spatially explicit characterizations (e.g. using a land class database to compute a composite roughness at each stage interval). Initial tests using more spatially explicit roughness calculations were unable to outperform the global composite roughness approach with the evaluation framework currently available.
-
-* Inputs: csv file containing list of feature_ids, in-channel roughness, and overbank roughness values
-* Outputs: new SRC attributes including composite roughness (Manning's n) and newly calculated discharge (recomputed Manning's equation)
 
 ## Adjusting/Optimizing SRC Roughness Coefficient
-The `Inundation Mapping` SRC optimization processes modifies the default HAND-derived synthetic rating curves by recomputing the Manning’s roughness coefficient at discrete locations. This process requires “benchmark” or “truth” data such as measured rating curves or point data indicating flood inundation extents. The goal of this process is to adjust the SRC discharge-stage pairs to more closely align with the input observations, thus yielding more accurate interpolations of stage with a given discharge value and ultimately more accurate inundation mapping
+
 
 ### USGS Rating Curve Data
 The United States Geological Survey maintains a [database of rating cuves](https://waterdata.usgs.gov/nwis) (stage vs. discharge) for 9,000+ gage locations across the country. These site-specific rating curves, based on measurements and observations, can be used to improve the accuracy of the default HAND synthetic rating curves. We have developed a workflow to link the database of USGS rating curves with the `Inundation Mapping` HAND attributes (i.e. crosswalk USGS gage locations to the corresponding FIM HydroID catchment and HAND value). The following steps summarize the workflow applied in `src/src_adjust_usgs_rating.py`:
