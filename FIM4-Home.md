@@ -3,7 +3,6 @@ Inundation Mapping is a growing software repository designed to generate Height 
 
 Inundation Mapping code is consistently being changed and upgraded. The current version is FIM4. It overcomes the catchment boundary issues and introduces generalized main stem (GMS) and Branch Zero to overcome processing speed. The repository is currently undergoing a significant documentation phase and a dependency refactor. Please refer to the [CHANGELOG](https://github.com/NOAA-OWP/inundation-mapping/blob/dev/docs/CHANGELOG.md) for the latest updates. For stability, we advise using the [latest released version of Inundation Mapping](https://github.com/NOAA-OWP/inundation-mapping/releases). Check out the Inundation Mapping [Quick Facts](https://github.com/NOAA-OWP/inundation-mapping/wiki/Inundation-Mapping-Quick-Facts) or the [Known Issues and Opportunities for Improvement](https://github.com/NOAA-OWP/inundation-mapping/wiki/Known-Shortcomings-and-Opportunities-for-Improvement) pages. Check out the [README](https://github.com/NOAA-OWP/inundation-mapping/blob/dev/README.md) for information on getting started or to see scientific credits and references.
 
-The Inundation Mapping repository includes functionality to evaluate the performance of HAND-derived FIMs using benchmark data derived from comparisons against FEMA BLE, USGS, RAS2FIM, IFC, and NWS models. This page describes the basic evaluation methodology used in the Inundation Mapping evaluation software.
 
 ## Generalized Main Stem (GMS)
 
