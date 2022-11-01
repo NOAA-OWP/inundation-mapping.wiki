@@ -11,17 +11,17 @@ The development of FIM4 is a workaround for a well-documented issue observed in 
 ### Source Data
 Inundation Mapping data sources include the NHDPlus HR, the National Water Model (NWM), the Advanced Hydrologic Prediction Service (AHPS), the National Levee Database (NLD), the USGS Watershed Boundary Dataset (WBD), and other ancillary datasets.
 
-See [Input Data Dictionary](https://github.com/NOAA-OWP/cahaba/wiki/Input-Data-Dictionary) for more information.
+See [Input Data Dictionary](https://github.com/NOAA-OWP/cahaba/wiki/FIM4-Input-Data-Dictionary) for more information.
 
 ### Accuracy
 Generally, the Inundation Mapping HAND is a "high-flow" model, meaning it performs better at higher flows than at lower flows. Two primary reasons for this behavior are 1) the lack of represented bathymetry in the 10m DEM (HAND underestimates in-channel conveyance area) and 2) the Manning’s roughness values in the Inundation Mapping HAND model have been predominantly optimized for model skill at high magnitude flood conditions (i.e. 100yr+ flows).
 
 The Inundation Mapping team has developed automated evaluation software to measure FIM performance in multiple flow scenarios. This software is used to ensure that enhancements and bug fixes improve skill broadly across our national testing domain, and to protect against regressions.
 
-See [Evaluating HAND Performance](https://github.com/NOAA-OWP/cahaba/wiki/Evaluating-HAND-Performance) for more information.
+See [Evaluating HAND Performance](https://github.com/NOAA-OWP/cahaba/wiki/FIM4-Evaluating-HAND-Performance) for more information.
 
 ### Versioning
-The Inundation Mapping project adheres to [Semantic Versioning](https://semver.org/). Please refer to the [CHANGELOG](https://github.com/NOAA-OWP/cahaba/blob/dev/docs/CHANGELOG.md) for details on the latest changes. If downloading this software, we recommend getting the [latest official release](https://github.com/NOAA-OWP/cahaba/releases). 
+The Inundation Mapping project adheres to [Semantic Versioning](https://semver.org/). Please refer to the [CHANGELOG](https://github.com/NOAA-OWP/cahaba/blob/dev/docs/CHANGELOG.md) for details on the latest changes. If downloading this software, we recommend getting the [latest official release](https://github.com/NOAA-OWP/inundation-mapping/releases). 
 
 ### Getting Involved
-Please refer to the Inundation Mapping [README](https://github.com/NOAA-OWP/cahaba/blob/dev/README.md) for details on getting involved.
+Please refer to the Inundation Mapping [README](https://github.com/NOAA-OWP/inundation-mapping/blob/dev/README.md) for details on getting involved.
