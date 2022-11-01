@@ -29,7 +29,7 @@ _**Standard Outputs in each hydroTable.csv**_
 | WettedPerimeter (m)	| Water-occupied wetted perimeter (reach-averaged)	| meters |
 
 
-_**Additional Output Variables appended during [Synthetic Rating Curve Post-processing](https://github.com/NOAA-OWP/inundation-mapping/wiki/Synthetic-Rating-Curve-Enhancements)**_
+_**Additional Output Variables appended during [Synthetic Rating Curve Post-processing](https://github.com/NOAA-OWP/inundation-mapping/wiki/FIM4-Synthetic-Rating-Curve-Enhancements)**_
 | Variable | Description | Units |
 | ------------- | ------------- | ------------- |
 | adjust_ManningN	| Manning's roughness value calculated during localized calibration/optimization routine (computed from observations)	|  |
