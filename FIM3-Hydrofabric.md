@@ -1,5 +1,5 @@
 ### Background
-A [hydrofabric](https://noaa-owp.github.io/hyAggregate/) is an underlying set of data that is used to create a digital representation of a hydrologic model. The Inundation Mapping hydrofabric represents the fundamental components of the flood inundation mapping (FIM) model. The FIM4 Inundation Mapping hydrofabric is derived from the National Hydrography Dataset - High Resolution ([NHDPlusHR]([https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)). These layers include NHDPlusHR-derived streams, NHDPlusHR elevation rasters, the Watershed Boundary Dataset (WBD), NWM v2.1 flowlines, NWM v2.1 catchments, NWM v2.1 lakes, the National Levee Database, USGS gages, RFC forecasting sites (AHPS/NWS), [OpenStreetMap](https://osmdata.openstreetmap.de/data/water-polygons.html) coastal boundaries, and [GLAHF](https://www.glahf.org/data) Great Lakes boundaries.
+A [hydrofabric](https://noaa-owp.github.io/hyAggregate/) is an underlying set of data that is used to create a digital representation of a hydrologic model. The Inundation Mapping hydrofabric represents the fundamental components of the flood inundation mapping (FIM) model. The Inundation Mapping hydrofabric is derived from the National Hydrography Dataset - High Resolution ([NHDPlusHR]([https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)](https://www.usgs.gov/core-science-systems/ngp/national-hydrography/nhdplus-high-resolution)). These layers include NHDPlusHR-derived streams, NHDPlusHR elevation rasters, the Watershed Boundary Dataset (WBD), NWM v2.1 flowlines, NWM v2.1 catchments, NWM v2.1 lakes, the National Levee Database, USGS gages, RFC forecasting sites (AHPS/NWS), [OpenStreetMap](https://osmdata.openstreetmap.de/data/water-polygons.html) coastal boundaries, and [GLAHF](https://www.glahf.org/data) Great Lakes boundaries.
 
 For more information on these layers, please see the Inundation Mapping [Input Data Dictionary](https://github.com/NOAA-OWP/inundation-mapping/wiki/FIM3-Input-Data-Dictionary).
 
@@ -10,7 +10,7 @@ Currently, the NWM hydrofabric is derived from the National Hydrography Dataset 
 
 ### Preprocessing
 
-The following Python scripts can be used to download and preprocess the Inundation Mapping input data to prepare it for HAND production. If you are interested in downloading the final outputs, please see instructions on the [Read Me](https://github.com/NOAA-OWP/cahaba/blob/dev/README.md).
+The following Python scripts can be used to download and preprocess the Inundation Mapping input data to prepare it for HAND production. If you are interested in downloading the final outputs, please see instructions on the [Read Me](https://github.com/NOAA-OWP/inundation-mapping/blob/dev/README.md).
 
 1. `acquire_and_preprocess_inputs.py` - downloads NHDPlusHR rasters/vectors as well as the WBD dataset. 
 
