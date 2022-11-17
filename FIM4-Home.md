@@ -7,7 +7,7 @@ Inundation Mapping code is consistently being changed and upgraded. The current 
 ## Generalized Main Stem (GMS)
 
 The GMS configuration derives Level Path Branches via an algorithm the starts at the highest stream order, concatenating back to the 3, and calling that collection a branch. A detailed explanation from the authors can be found [here.](https://ui.adsabs.harvard.edu/abs/2021AGUFM.H55U0980A/abstract)
-The GMS selection routine takes place in the file [derive_level_paths.py](https://github.com/NOAA-OWP/inundation-mapping/blob/dev/src/gms/derive_level_paths.py)
+The GMS selection routine takes place in the file [derive_level_paths.py](https://github.com/NOAA-OWP/inundation-mapping/blob/dev/src/gms/derive_level_paths.py).
 
 ## Branch Zero
 
