@@ -18,7 +18,7 @@ Branch Zero is created alongside GMS and can be used to supplement the output of
 </p>
 
 <p align="center">
-    <em>Figure 1: Visualization of the change in coverage between GMS and BZ.  <em>
+    <em>Figure 1: Visualization of the change in coverage between GMS and Branch Zero.  <em>
 </p>
 
 
