@@ -4,9 +4,22 @@ Inundation Mapping is currently configured to perform processing at a spatial re
 ### Processing Units
 Inundation Mapping performs its processing at the HUC8 scale. All posted Inundation Mapping outputs and model evaluation metrics are generated at the HUC8 scale. HAND and SRC outputs are in meters.
 
-### GMS Routine
-FIM4 supports a single configuration built from “Generalized Main Stem” (GMS) and “Branch Zero” (BZ) composite. The FR configuration mostly aligns with the National Water Model stream network. GMS is a technique to generate multiple hand models for a single watershed, and allows for layered inundation with consistent coverage increase.
-The development of FIM4 is a workaround for a well-documented issue observed in the FIM3 HAND grid, where generated FIMs failed to perform across HUC8 boundaries.
+### Generalized Main Stem (GMS)
+
+The GMS configuration derives Level Path Branches via an algorithm the starts at the highest stream order, concatenating back to the 3, and calling that collection a branch. A detailed explanation from the authors can be found [here.](https://ui.adsabs.harvard.edu/abs/2021AGUFM.H55U0980A/abstract)
+The GMS selection routine takes place in the file [derive_level_paths.py](https://github.com/NOAA-OWP/inundation-mapping/blob/dev/src/gms/derive_level_paths.py).
+
+### Branch Zero
+
+Branch Zero is created alongside GMS and can be used to supplement the output of GMS.
+
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/97476664/198391052-aa944084-0872-4bdd-bd3c-772546285b1e.png width="650">
+</p>
+
+<p align="center">
+    <em>Figure 1: Visualization of the change in coverage between GMS and Branch Zero.  <em>
+</p>
 
 ### Source Data
 Inundation Mapping data sources include the NHDPlus HR, the National Water Model (NWM), the Advanced Hydrologic Prediction Service (AHPS), the National Levee Database (NLD), the USGS Watershed Boundary Dataset (WBD), and other ancillary datasets.
