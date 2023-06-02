@@ -3,10 +3,10 @@ This page lists some, but not all, of the known issues and opportunities for HAN
 ## Known Shortcomings
 
 #### Lack of Channel Bathymetry Data
-The 10m currently used by Inundation Mapping does not include a detailed representation of channel bathymetry. When the 10m DEMs were collected, the sensors  could not penetrate the surface water and image the channel bottom. As a result, the water surface elevation at the time of the DEM's collection constitute the elevation values within rivers. This lack of channel bathymetry information often results in an overprediction of flooding by HAND-derived inundation maps, and is most pronounced at lower flows.
+The 10m currently used by Inundation Mapping does not include a detailed representation of channel bathymetry. When the 10m DEMs were collected, the sensors could not penetrate the surface water and image the channel bottom. As a result, the water surface elevation at the time of the DEM's collection constitutes the elevation values within rivers. This lack of channel bathymetry information often results in an overprediction of flooding by HAND-derived inundation maps, and is most pronounced at lower flows.
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/23247850/242979327-90e25483-d842-4909-8528-e13328570770.jpg width="850">
+    <img src=https://user-images.githubusercontent.com/23247850/242979327-90e25483-d842-4909-8528-e13328570770.jpg width="600">
 </p>
 
 #### Synthetic Rating Curves (SRCs)
@@ -28,5 +28,5 @@ In hydroconditioning, DEMs are treated so that thalwegs elevations are forced to
 #### LiDAR Testing
 Future Inundation Mapping work seeks to experiment with HAND production using LiDAR, where available.
 #### Code Optimization
-In general, the Inundation Mapping codebase is modular and relatively computationally efficient. But there is always room for improvement. Furthermore, with an eye towards future LiDAR development, we expect that some of the existing Inundation Mapping code will need to be refactored to handle the larger LiDAR datasets.
+In general, the Inundation Mapping codebase is modular and relatively computationally efficient. But there is always room for improvement. Furthermore, with an eye toward future LiDAR development, we expect that some of the existing Inundation Mapping code will need to be refactored to handle the larger LiDAR datasets.
 
