@@ -5,6 +5,10 @@ This page lists some, but not all, of the known issues and opportunities for HAN
 #### Lack of Channel Bathymetry Data
 The 10m currently used by Inundation Mapping does not include a detailed representation of channel bathymetry. When the 10m DEMs were collected, the sensors  could not penetrate the surface water and image the channel bottom. As a result, the water surface elevation at the time of the DEM's collection constitute the elevation values within rivers. This lack of channel bathymetry information often results in an overprediction of flooding by HAND-derived inundation maps, and is most pronounced at lower flows.
 
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/23247850/242979327-90e25483-d842-4909-8528-e13328570770.jpg width="650">
+</p>
+
 #### Synthetic Rating Curves (SRCs)
 SRCs are used to interpolate a stage from a discharge value. There are several known shortcomings associated with the 10m HAND-derived SRCs, including a tendency to overpredict stage at low flows (see Lack of Channel Bathymetry Data). To combat this issue, there is an ongoing effort within Inundation Mapping to estimate and represent bathymetry in the SRCs.
 
