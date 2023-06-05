@@ -85,10 +85,10 @@ The primary goal of the Hydrologic Engineering Center (CEIWR-HEC) is to support 
 
 An area-based comparison is employed using a contingency table approach.
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132701517-88cc357a-d4d5-438d-a034-7c9114677f23.png width="1000">
+    <img src=https://user-images.githubusercontent.com/69594899/132701517-88cc357a-d4d5-438d-a034-7c9114677f23.png width="700">
 </p>
 <p align="center">
-    <em>Figure 3: Example contingency map.<em>
+    <em>Figure 5: Example contingency map.<em>
 </p>
 
 The predicted flood inundation map is evaluated against a benchmark dataset and divided into four categories (True Positive, False Positive, False Negative, and True Negative) and these categories comprise a 2x2 contingency table.
