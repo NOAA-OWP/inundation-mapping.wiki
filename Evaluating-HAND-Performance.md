@@ -12,6 +12,12 @@ Evaluation techniques can use event-based or model-based benchmark datasets as a
 3) Post-flood damage reports and claims.
 4) Model-based benchmark datasets. Model-based benchmark datasets can include any modeled FIM of a known quality, such as NWS- and USGS-produced HEC-RAS derived maps at river gages, FEMA Base Level Engineering (BLE) maps, Iowa Flood Center (IFC), and RAS2FIM.
 
+
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/23247850/243456331-a4a7646a-2ffc-4437-94eb-627a63523148.png width="1000">
+</p>
+
+
 ### Analysis Methods
 Multiple methods exist for the evaluation of FIMs. Some of these methods include, but are not limited to: 
 
