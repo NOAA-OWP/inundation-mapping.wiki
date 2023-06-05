@@ -94,10 +94,10 @@ An area-based comparison is employed using a contingency table approach.
 The predicted flood inundation map is evaluated against a benchmark dataset and divided into four categories (True Positive, False Positive, False Negative, and True Negative) and these categories comprise a 2x2 contingency table.
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132696858-4b24b1db-72f0-4633-ab15-733870246d88.png width="500">
+    <img src=https://user-images.githubusercontent.com/69594899/132696858-4b24b1db-72f0-4633-ab15-733870246d88.png width="600">
 </p>
 <p align="center">
-    <em>Figure 4: Example contingency table.<em>
+    <em>Figure 6: Example contingency table.<em>
 </p>
 
 
