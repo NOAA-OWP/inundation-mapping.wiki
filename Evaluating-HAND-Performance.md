@@ -58,7 +58,7 @@ Generally, flows associated with supplied depth grids were not available, theref
 </p>
 
 <p align="center">
-    <em>Figure 2: Example of Action, Flood, Moderate, and Major flood stages at an AHPS site<em>
+    <em>Figure 3: Example of Action, Flood, Moderate, and Major flood stages at an AHPS site<em>
 </p>
 
 
