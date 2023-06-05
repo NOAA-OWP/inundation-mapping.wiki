@@ -18,7 +18,7 @@ Evaluation techniques can use event-based or model-based benchmark datasets as a
 </p>
 
 <p align="center">
-    <em>Figure 1: Benchmark Datasets to Evaluate the predictive skill of modeled flood inundation maps (FIMs)<em>
+    <em>Figure 1: Benchmark datasets to evaluate the predictive skill of modeled flood inundation maps (FIMs)<em>
 </p>
 
 ### Analysis Methods
