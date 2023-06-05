@@ -85,7 +85,7 @@ The primary goal of the Hydrologic Engineering Center (CEIWR-HEC) is to support 
 
 An area-based comparison is employed using a contingency table approach.
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132701517-88cc357a-d4d5-438d-a034-7c9114677f23.png width="500">
+    <img src=https://user-images.githubusercontent.com/69594899/132701517-88cc357a-d4d5-438d-a034-7c9114677f23.png width="1000">
 </p>
 <p align="center">
     <em>Figure 3: Example contingency map.<em>
