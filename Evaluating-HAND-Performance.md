@@ -44,7 +44,7 @@ For this analysis, FIM evaluation involved comparison against FEMA depth grids (
 </p>
 
 <p align="center">
-    <em>Figure 1: FEMA BFE viewer contains BLE datasets such as depth grids and model data across the south-central U.S.<em>
+    <em>Figure 2: FEMA BFE viewer contains BLE datasets such as depth grids and model data across the south-central U.S.<em>
 </p>
 
 
