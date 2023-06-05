@@ -14,7 +14,7 @@ Evaluation techniques can use event-based or model-based benchmark datasets as a
 
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/23247850/243456331-a4a7646a-2ffc-4437-94eb-627a63523148.png width="1000">
+    <img src=https://user-images.githubusercontent.com/23247850/243459601-4fa84744-846d-4286-800a-9dbbaf4fa805.png width="1000">
 </p>
 
 <p align="center">
