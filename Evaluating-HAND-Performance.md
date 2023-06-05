@@ -63,12 +63,19 @@ Generally, flows associated with supplied depth grids were not available, theref
 
 
 ### Iowa Flood Center Data
-In 2010, IFC researchers used laser radar (LiDAR) data provided by the IDNR that allowed them to precisely map Iowa’s river and stream network, develop computer-based flood simulations, and delineate floodplains with reasonable accuracy. The maps show the probability, extent, and depth of flooding for every Iowa stream draining more than one square mile.
+In 2010, IFC researchers used laser radar (LiDAR) data provided by the IDNR, allowing them to precisely map Iowa’s river and stream network, develop computer-based flood simulations, and delineate floodplains with reasonable accuracy. The maps show the probability, extent, and depth of flooding for every Iowa stream draining more than one square mile.
 
 Completed in 2016, these maps are a critical resource to help citizens, emergency managers, and other community decision-makers identify and communicate Iowa’s flood hazards. The maps also support informed decision-making on managing floodplain areas. Funding from the Iowa Natural Heritage Foundation allowed the team to also create maps for 2-, 5-, 10-, 25-, 50-, and 200-year floods.
 
 The IFC developed floodplain maps show the probability, extent, and depth of flooding for every Iowa stream draining more than one square mile. The maps are freely accessible through the [Iowa Flood Information System](http://ifis.iowafloodcenter.org/ifis).
 
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/23247850/243467276-2c7565d0-7281-46f6-b10d-18d7d2568882.png width="375">
+</p>
+
+<p align="center">
+    <em>Figure 4: Iowa Flood Information System (IFIS) that provides community-based flood conditions, forecasts, and inundation maps<em>
+</p>
 
 ### RAS2FIM
 The primary goal of the Hydrologic Engineering Center (CEIWR-HEC) is to support the nation in its water resources management responsibilities. As such the U.S. Army Corps of Engineers produces the [River Analysis System (HEC-RAS) ](https://www.hec.usace.army.mil/software/hec-ras/). FIM4 inundation-mapping utilizes these source data via the [RAS2FIM](https://github.com/NOAA-OWP/ras2fim/) repository. 
