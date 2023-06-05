@@ -8,7 +8,7 @@ Multiple benchmark dataset types and analysis methods allow evaluation of the pr
 Evaluation techniques can use event-based or model-based benchmark datasets as appropriate. Some of the event-based benchmark dataset options include, but are not limited to: 
 
 1) Observed high water marks collected after a flood event.
-2) Remotely sensed imagery (optical or synthetic aperture radar are commonly used).
+2) Remotely sensed imagery (optical or synthetic aperture radar is commonly used).
 3) Post-flood damage reports and claims.
 4) Model-based benchmark datasets. Model-based benchmark datasets can include any modeled FIM of a known quality, such as NWS- and USGS-produced HEC-RAS derived maps at river gages, FEMA Base Level Engineering (BLE) maps, Iowa Flood Center (IFC), and RAS2FIM.
 
@@ -17,6 +17,9 @@ Evaluation techniques can use event-based or model-based benchmark datasets as a
     <img src=https://user-images.githubusercontent.com/23247850/243456331-a4a7646a-2ffc-4437-94eb-627a63523148.png width="1000">
 </p>
 
+<p align="center">
+    <em>Figure 1: Benchmark Datasets to Evaluate the predictive skill of modeled flood inundation maps (FIMs)<em>
+</p>
 
 ### Analysis Methods
 Multiple methods exist for the evaluation of FIMs. Some of these methods include, but are not limited to: 
