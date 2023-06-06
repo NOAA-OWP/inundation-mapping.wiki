@@ -54,7 +54,7 @@ Study results were collected from high quality flood studies performed on small 
 Generally, flows associated with supplied depth grids were not available, therefore, they were estimated from the rating curve associated with the site. In some instances, the USGS inundation studies did provide flows associated with supplied depth grids and these supplied flows were used in place of the rating curve. Flood maps, corresponding to Action, Minor, Moderate, and Major flood categories were programmatically selected for each site and assessed. It should be noted that not all AHPS sites had depth grids available for evaluation for every flood category. Additionally, some USGS inundation sites and NWS inundation sites were co-located. The USGS and NWS datasets were treated independently as there may have been differences in the associated flows as well as the benchmark grids themselves.   
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69594899/132696826-45ebb53d-022a-422f-ae54-0ef2de62df24.png width="375">
+    <img src=https://user-images.githubusercontent.com/69594899/132696826-45ebb53d-022a-422f-ae54-0ef2de62df24.png width="400">
 </p>
 
 <p align="center">
@@ -70,7 +70,7 @@ Completed in 2016, these maps are a critical resource to help citizens, emergenc
 The IFC developed floodplain maps show the probability, extent, and depth of flooding for every Iowa stream draining more than one square mile. The maps are freely accessible through the [Iowa Flood Information System](http://ifis.iowafloodcenter.org/ifis).
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/23247850/243464322-8da0e04b-5a2d-478b-b96d-36d8ce03a2a7.png width="650">
+    <img src=https://user-images.githubusercontent.com/23247850/243464322-8da0e04b-5a2d-478b-b96d-36d8ce03a2a7.png width="400">
 </p>
 
 <p align="center">
