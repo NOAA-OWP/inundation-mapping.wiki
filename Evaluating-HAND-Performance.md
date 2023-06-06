@@ -70,7 +70,7 @@ Completed in 2016, these maps are a critical resource to help citizens, emergenc
 The IFC developed floodplain maps show the probability, extent, and depth of flooding for every Iowa stream draining more than one square mile. The maps are freely accessible through the [Iowa Flood Information System](http://ifis.iowafloodcenter.org/ifis).
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/23247850/243464322-8da0e04b-5a2d-478b-b96d-36d8ce03a2a7.png width="400">
+    <img src=https://user-images.githubusercontent.com/23247850/243464322-8da0e04b-5a2d-478b-b96d-36d8ce03a2a7.png width="500">
 </p>
 
 <p align="center">
