@@ -18,11 +18,11 @@ Two difficulties arise when attempting to apply variable roughness coefficients 
      * Development of Variable Roughness Coefficient is ongoing and underway.
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/23247850/243830597-ed293717-d218-4129-bee1-4032b58b592f.png width="900">
+    <img src=https://user-images.githubusercontent.com/23247850/243830597-ed293717-d218-4129-bee1-4032b58b592f.png width="1000">
 </p>
 
 <p align="center">
-    <em> Figure 1.<em>
+    <em> Figure 1: Synthetic cross-section subdivision with variable roughness coefficients.<em>
 </p>
 
 ### USGS Rating Curve Data
