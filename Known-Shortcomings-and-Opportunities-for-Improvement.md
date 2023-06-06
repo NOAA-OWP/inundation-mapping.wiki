@@ -3,7 +3,7 @@ This page lists some, but not all, of the known issues and opportunities for HAN
 ## Known Shortcomings
 
 #### Lack of Channel Bathymetry Data
-The 10m currently used by Inundation Mapping does not include a detailed representation of channel bathymetry. When the 10m DEMs were collected, pulsed laser beams from an aircraft or satellite could not penetrate the surface water and image the channel bottom. As a result, the water surface elevation at the time of the DEM's collection constitutes the elevation values within rivers. This lack of channel bathymetry information can result in an overprediction of flooding by HAND-derived inundation maps, and is most pronounced at lower flows.
+The 10m currently used by Inundation Mapping does not include a detailed representation of channel bathymetry. When the 10m DEMs were collected, pulsed laser beams from an aircraft or satellite could not penetrate the surface water and image the channel bottom. As a result, the water surface elevation at the time of the DEM's collection constitutes the elevation values within rivers. This lack of channel bathymetry information can result in an overprediction of flooding by HAND-derived inundation maps and is most pronounced at lower flows.
 
 <p align="center">
     <img src=https://user-images.githubusercontent.com/23247850/242979327-90e25483-d842-4909-8528-e13328570770.jpg width="600">
@@ -24,7 +24,7 @@ Manning's Equation is used to convert modeled streamflow values into stage value
 </p>
 
 <p align="center">
-    <em>Figure 2: Lack of Confidence in Manning's n (Channel/Floodplain Roughness). n value is dynamic across space and time, making it difficult to settle on a Manning's n value that yields consistently good performance across a river. <em>
+    <em>Figure 2: Lack of Confidence in Manning's n (Channel/Floodplain Roughness). n value is dynamic across space and time, making it difficult to settle on a number that yields consistently good performance across river networks. <em>
 </p>
 
 Some of the ongoing efforts to optimize Manning's n include, but are not limited to:
