@@ -17,6 +17,14 @@ Two difficulties arise when attempting to apply variable roughness coefficients 
      * Several techniques have been tried, and while good, currently none are release ready.
      * Development of Variable Roughness Coefficient is ongoing and underway.
 
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/23247850/243830597-ed293717-d218-4129-bee1-4032b58b592f.png width="900">
+</p>
+
+<p align="center">
+    <em> Figure 1.<em>
+</p>
+
 ### USGS Rating Curve Data
 The United States Geological Survey maintains a [database of rating curves](https://waterdata.usgs.gov/nwis) (stage vs. discharge) for 9,000+ gage locations across the country. These site-specific rating curves, based on measurements and observations, can be used to improve the accuracy of the default HAND synthetic rating curves. We have developed a workflow to link the database of USGS rating curves with the `Inundation Mapping` HAND attributes (i.e. crosswalk USGS gage locations to the corresponding FIM HydroID catchment and HAND value). The following steps summarize the workflow applied in `src/src_adjust_usgs_rating.py`:
 1. Read in USGS rating curve dataset from csv (created by `tools/rating_curve_get_usgs_curves.py`) and convert water surface elevation (NAVD88 elevation) from feet to meters
