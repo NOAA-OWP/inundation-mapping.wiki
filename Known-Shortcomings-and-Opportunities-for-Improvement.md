@@ -16,6 +16,14 @@ The 10m currently used by Inundation Mapping does not include a detailed represe
 #### Synthetic Rating Curves (SRCs)
 SRCs are used to interpolate a stage from a discharge value. There are several known shortcomings associated with the 10m HAND-derived SRCs, including a tendency to overpredict stage at low flows (see Lack of Channel Bathymetry Data). To combat this issue, there is an ongoing effort within Inundation Mapping to estimate and represent bathymetry in the SRCs.
 
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/23247850/243784057-a824fbb2-a9ff-4b25-8b32-6d50f5c9220a.jpg width="1100">
+</p>
+
+<p align="center">
+    <em>Figure 2: Examples of synthetic rating curve (SRC) limitations before calibration (a) and due to Manning's n limitations (b). <em>
+
+
 #### Lack of Confidence in Channel/Floodplain Roughness (Manning's n)
 Manning's Equation is used to convert modeled streamflow values into stage values, which are then applied to the HAND grid to yield a flood inundation map. This equation is very sensitive to Manning's n, used most commonly as a value approximation of channel and floodplain roughness. Because roughness is dynamic across space and time, with features appearing and disappearing with increasing distance from the channel, and with seasonal changes in vegetation, it is very difficult to settle on a Manning's n value that yields consistently good performance.
 
@@ -24,7 +32,7 @@ Manning's Equation is used to convert modeled streamflow values into stage value
 </p>
 
 <p align="center">
-    <em>Figure 2: Example of lack of Confidence in Manning's n (Channel/Floodplain Roughness). n value is dynamic across space and time, making it difficult to settle on a number that yields consistently good performance across river networks. <em>
+    <em>Figure 3: Example of lack of Confidence in Manning's n (Channel/Floodplain Roughness). n value is dynamic across space and time, making it difficult to settle on a number that yields consistently good performance across river networks. <em>
 </p>
 
 Some of the ongoing efforts to optimize Manning's n include, but are not limited to:
