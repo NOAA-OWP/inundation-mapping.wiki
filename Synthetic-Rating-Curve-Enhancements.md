@@ -18,7 +18,7 @@ Two difficulties arise when attempting to apply variable roughness coefficients 
      * Development of Variable Roughness Coefficient is ongoing and underway.
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/23247850/243830597-ed293717-d218-4129-bee1-4032b58b592f.png width="1000">
+    <img src=https://user-images.githubusercontent.com/23247850/243834154-b7b0def0-8ba2-41b8-84ca-90dec96922f3.png width="1000">
 </p>
 
 <p align="center">
