@@ -19,6 +19,14 @@ SRCs are used to interpolate a stage from a discharge value. There are several k
 #### Lack of Confidence in Channel/Floodplain Roughness (Manning's n)
 Manning's Equation is used to convert modeled streamflow values into stage values, which are then applied to the HAND grid to yield a flood inundation map. This equation is very sensitive to Manning's n, used most commonly as a value approximation of channel and floodplain roughness. Because roughness is dynamic across space and time, with features appearing and disappearing with increasing distance from the channel, and with seasonal changes in vegetation, it is very difficult to settle on a Manning's n value that yields consistently good performance.
 
+<p align="center">
+    <img src=https://user-images.githubusercontent.com/23247850/243772319-a7ed8a8b-20b2-43e6-9870-cb059ae9f4b4.jpg width="700">
+</p>
+
+<p align="center">
+    <em>Figure 2: Manning's n, used most commonly as a value approximation of channel and floodplain roughness. Because roughness is dynamic across space and time, with features appearing and disappearing with increasing distance from the channel, and with seasonal changes in vegetation, it is very difficult to settle on a Manning's n value that yields consistently good performance. <em>
+</p>
+
 Some of the ongoing efforts to optimize Manning's n include, but are not limited to:
 * A multi-n approach, where different N values are used in different parts of the channel
 * Using n values established by studies of landcover
