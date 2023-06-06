@@ -24,7 +24,7 @@ Manning's Equation is used to convert modeled streamflow values into stage value
 </p>
 
 <p align="center">
-    <em>Figure 2: Manning's n, used most commonly as a value approximation of channel and floodplain roughness. Because roughness is dynamic across space and time, with features appearing and disappearing with increasing distance from the channel, and with seasonal changes in vegetation, it is very difficult to settle on a Manning's n value that yields consistently good performance. <em>
+    <em>Figure 2: Lack of Confidence in Manning's n (Channel/Floodplain Roughness). n value is dynamic across space and time, making it difficult to settle on a Manning's n value that yields consistently good performance across a river. <em>
 </p>
 
 Some of the ongoing efforts to optimize Manning's n include, but are not limited to:
