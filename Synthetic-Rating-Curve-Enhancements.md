@@ -45,7 +45,7 @@ After generating the crosswalked rating curve dataframe, the SRC adjustments (op
 </p>
 
 <p align="center">
-    <em> Figure 2: Conceptual figure showing a USGS gage rating curve (left) sampled at discrete flow recurrence intervals and the resulting adjusted SRC (right).<em>
+    <em> Figure 2: Conceptual figure showing a USGS gage rating curve and adjusted HAND synthetic rating curve (SRC).<em>
 </p>
 
 ### Benchmark FIM Spatial Data
