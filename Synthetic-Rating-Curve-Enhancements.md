@@ -64,7 +64,7 @@ Upon generating the crosswalked rating curve dataframe, the SRC adjustments (mod
 * Outputs: dataframe containing "hydroid", "flow", "submitter", "coll_time", "flow_unit", "layer", and median "HAND" value
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69868854/156260754-2cf05523-236e-4c08-bddc-c7ff8a1c5bab.png width="700">
+    <img src=https://user-images.githubusercontent.com/69868854/156260754-2cf05523-236e-4c08-bddc-c7ff8a1c5bab.png width="900">
 </p>
 
 <p align="center">
