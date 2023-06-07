@@ -22,7 +22,7 @@ SRCs are used to interpolate a stage from a discharge value. There are several k
 
 <p align="center">
     <em>Figure 2: Examples of synthetic rating curve (SRC) limitations before calibration (a) and due to Manning's n limitations (b). <em>
-
+</p>
 
 #### Lack of Confidence in Channel/Floodplain Roughness (Manning's n)
 Manning's Equation is used to convert modeled streamflow values into stage values, which are then applied to the HAND grid to yield a flood inundation map. This equation is very sensitive to Manning's n, used most commonly as a value approximation of channel and floodplain roughness. Because roughness is dynamic across space and time, with features appearing and disappearing with increasing distance from the channel, and with seasonal changes in vegetation, it is very difficult to settle on a Manning's n value that yields consistently good performance.
