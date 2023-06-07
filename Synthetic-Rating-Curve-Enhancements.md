@@ -94,7 +94,7 @@ After creating the dataframe of benchmark water surface elevation and associated
 * Outputs: catchments polygon layer (.gpkg) with appended attributes for SRC adjustments field and updated hydroTable.csv with new/modified attributes
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69868854/156260834-a557cb68-9863-46a2-be38-d6799c46115a.png width="900">
+    <img src=https://user-images.githubusercontent.com/69868854/156260834-a557cb68-9863-46a2-be38-d6799c46115a.png width="1000">
 </p>
 
 <p align="center">
