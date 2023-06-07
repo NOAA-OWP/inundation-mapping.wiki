@@ -1,9 +1,9 @@
-In order to derive spatially-explicit inundation outputs, Inundation Mapping uses synthetically derived rating curves to relate an input flow value to its corresponding HAND stage value for a given reach. Synthetic rating curves (SRC) are calculated using the HAND terrain data to compute channel/floodplain geometry including reach-averaged variables for wetted perimeter, hydraulic radius, and cross-section area. Next, Manning's equation is calculated at 0.5ft intervals to derive a reach-averaged SRC for every unique flowline.
+To derive spatially-explicit inundation outputs, Inundation Mapping uses synthetically derived rating curves to relate an input flow value to its corresponding HAND stage value for a given reach. Synthetic rating curves (SRC) are calculated using the HAND terrain data to compute channel/floodplain geometry including reach-averaged variables for wetted perimeter, hydraulic radius, and cross-section area. Next, Manning's equation is calculated at 0.5ft intervals to derive a reach-averaged SRC for every unique flowline.
 
 There are numerous known biases and shortcomings with the baseline SRC generation in Inundation Mapping including unaccounted for bathymetry volume, simplified Manning's roughness application, and terrain hydroconditioning artifacts. The following Inundation Mapping SRC post-processing modules attempt to correct or compensate for some of these known issues.
 
 ## Bankfull Identification
-There are many complex problems that arise when attempting to implement the HAND FIM Inundation Process against real world data. The inundation mapping process is not a hydrologic model, rather it is a data driven real time forecast dialed to previous flood events. This means that while the inundation process uses geo-morphological and flow data, it is not the goal of the inundation team to develop a hydrologic model that incorporates real values for Manning's Roughness Coefficient. The Manning's Roughness Coefficient is used rather as a dial to calibrate the HAND FIM predicted stage against truth data.
+Many complex problems arise when attempting to implement the HAND FIM Inundation Process against real world data. The inundation mapping process is not a hydrologic model, rather it is a data driven real time forecast dialed to previous flood events. This means that while the inundation process uses geo-morphological and flow data, it is not the goal of the inundation team to develop a hydrologic model that incorporates real values for Manning's Roughness Coefficient. The Manning's Roughness Coefficient is used rather as a dial to calibrate the HAND FIM predicted stage against truth data.
 Though the Manning's Roughness Coefficient does not represent real world friction in the FIM model, it has been shown that assigning different Manning's Roughness Coefficient to both flow through a river channel and flow "out of banks" enhances HAND FIM performance. 
 
 Two difficulties arise when attempting to apply variable roughness coefficients to in-bank and out-of-bank flow. Those two problems are as such:
@@ -13,16 +13,16 @@ Two difficulties arise when attempting to apply variable roughness coefficients 
      * A method for correct "bankfull identification" is ongoing and underway.
 
 * The second problem is the actual assignment of variable roughness values, and how to incorporate that into the workflow. 
-     * The goal of this process is to adjust the Manning's N per stage such that SRC discharge-stage pairs more closely align with the input observations, thus yielding more accurate interpolations of stage with a given discharge value and ultimately more accurate inundation mapping
+     * The goal of this process is to adjust the Manning's N per stage such that SRC discharge-stage pairs more closely align with the input observations, thus yielding more accurate interpolations of the stage with a given discharge value and ultimately more accurate inundation mapping
      * Several techniques have been tried, and while good, currently none are release ready.
      * Development of Variable Roughness Coefficient is ongoing and underway.
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/23247850/243834154-b7b0def0-8ba2-41b8-84ca-90dec96922f3.png width="1000">
+    <img src=https://user-images.githubusercontent.com/23247850/244172820-71d04cf9-1124-480a-a81a-c556d47d4fa9.jpg width="1000">
 </p>
 
 <p align="center">
-    <em> Figure 1: Synthetic cross-section subdivision with variable roughness coefficients.<em>
+    <em> Figure 1: Synthetic cross-section subdivision with variable roughness coefficients and corresponding SRC.<em>
 </p>
 
 ### USGS Rating Curve Data
@@ -58,7 +58,7 @@ Detailed hydrologic and hydraulic modeling studies provide another source of “
 6. Check that there are valid observations for each HUC/catchment and output a pandas dataframe to pass to update_rating_curve
 7. Log any data anomalies or discrepancies
 
-Upon generating the crosswalked rating curve dataframe, the SRC adjustments (modified  roughness coefficient and discharge) are computed via Manning’s equation - see _Adjusting the Synthetic Rating Curves_ section below. Note that this spatial dataset aims to provide the framework for additional “observation” data streams in the future (e.g. field reports of FIM extent reported during/after an event).
+Upon generating the crosswalked rating curve dataframe, the SRC adjustments (modified roughness coefficient and discharge) are computed via Manning’s equation - see _Adjusting the Synthetic Rating Curves_ section below. Note that this spatial dataset aims to provide the framework for additional “observation” data streams in the future (e.g. field reports of FIM extent reported during/after an event).
 
 * Inputs: .gpkg layer containing observed/truth FIM extent points and associated flow value, HUC polygon boundaries, and FIM output directory/files
 * Outputs: dataframe containing "hydroid", "flow", "submitter", "coll_time", "flow_unit", "layer", and median "HAND" value
@@ -76,19 +76,19 @@ After creating the dataframe of benchmark water surface elevation and associated
 
 `src_roughness_optimization.py` workflow:
 1. Read in each HUC `hydroTable.csv`
-2. Loop through the user provided benchmark database (HAND value and discharge) and locate the corresponding SRC geometry variables (i.e. cross section area, slope, wetted perimeter) for the closest matching stage value
+2. Loop through the user provided benchmark database (HAND value and discharge) and locate the corresponding SRC geometry variables (i.e. cross-section area, slope, wetted perimeter) for the closest matching stage value
 3. Calculate a new `hydroid_ManningN` variable for each unique input observation using Manning's equation
 4. Create a dataframe to check for erroneous/anomalous roughness coefficient values and log results
 5. Calculate a median `hydroid_ManningN` to address cases with multiple benchmark entries for a single HydroID catchment 
 6. Calculate a median `featureid_ManningN` value per NWM feature_id (propagates the new roughness coefficient to adjoining HydroIDs that share a feature_id)
 7. Create HydroID flowline attributes to traverse the flow network and account for tributaries and water body junctions 
-8. Calculate a `group_ManningN` (average roughness coefficient for adjoining hydroids) and apply values downstream to non-calibrated hydroids (constrained to first 10km of downstream flowline distance - user can set this distance as an input arg)
+8. Calculate a `group_ManningN` (average roughness coefficient for adjoining hydroids) and apply values downstream to non-calibrated hydroids (constrained to the first 10km of downstream flowline distance - user can set this distance as an input arg)
 9. Create a variable `adjust_ManningN` by combining the hydroid_ManningN, `featid_ManningN`, and` group_ManningN` variables (prioritize in that order)
 10. Rename the original hydroTable variables (e.g. `ManningN` → `default_ManningN`) to allow new calculations to use the primary variable name
 11. Merge in previous SRC adjustments (where available) for HydroIDs that do not have a new `adjust_ManningN` value
 12. Calculate a modified `discharge_cms` (Manning’s equation) for locations with a valid `adjust_ManningN`
 13. Export a new hydroTable.csv and overwrite the previous version
-14. Update the catchments polygon .gpkg with joined attribute - `src_calibrated` to identify locations with new roughness coefficient calculations
+14. Update the catchments polygon .gpkg with a joined attribute - `src_calibrated` to identify locations with new roughness coefficient calculations
 
 * Inputs: FIM output directory/files, dataframe containing pre-processed benchmark/truth data 
 * Outputs: catchments polygon layer (.gpkg) with appended attributes for SRC adjustments field and updated hydroTable.csv with new/modified attributes
