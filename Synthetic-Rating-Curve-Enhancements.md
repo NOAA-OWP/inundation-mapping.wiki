@@ -41,7 +41,7 @@ After generating the crosswalked rating curve dataframe, the SRC adjustments (op
 * Outputs: dataframe containing 'location_id','hydroid','feature_id','huc','hand','discharge_cms','nwm_recur_flow_cms','nwm_recur','layer'
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/23247850/244174851-e1f0ee21-74a2-4d71-bb82-4c7745dc2b14.jpg width="750">
+    <img src=https://user-images.githubusercontent.com/23247850/244174851-e1f0ee21-74a2-4d71-bb82-4c7745dc2b14.jpg width="650">
 </p>
 
 <p align="center">
@@ -68,7 +68,7 @@ Upon generating the crosswalked rating curve dataframe, the SRC adjustments (mod
 </p>
 
 <p align="center">
-    <em> Conceptual example of converting a flood extent boundary polygon (left) into a point database with attribute data (right).<em>
+    <em> Figure 3: Conceptual example of converting a flood extent boundary polygon (left) into a point database with attribute data (right).<em>
 </p>
 
 ### Adjusting the Synthetic Rating Curves
