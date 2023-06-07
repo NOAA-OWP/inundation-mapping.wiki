@@ -41,7 +41,7 @@ After generating the crosswalked rating curve dataframe, the SRC adjustments (op
 * Outputs: dataframe containing 'location_id','hydroid','feature_id','huc','hand','discharge_cms','nwm_recur_flow_cms','nwm_recur','layer'
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/23247850/244174851-e1f0ee21-74a2-4d71-bb82-4c7745dc2b14.jpg width="900">
+    <img src=https://user-images.githubusercontent.com/23247850/244174851-e1f0ee21-74a2-4d71-bb82-4c7745dc2b14.jpg width="750">
 </p>
 
 <p align="center">
