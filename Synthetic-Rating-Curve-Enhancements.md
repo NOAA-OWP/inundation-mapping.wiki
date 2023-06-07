@@ -41,11 +41,11 @@ After generating the crosswalked rating curve dataframe, the SRC adjustments (op
 * Outputs: dataframe containing 'location_id','hydroid','feature_id','huc','hand','discharge_cms','nwm_recur_flow_cms','nwm_recur','layer'
 
 <p align="center">
-    <img src=https://user-images.githubusercontent.com/69868854/156260615-206bdbc1-6e9a-4c0b-8ed8-bc013ffcfec4.png width="900">
+    <img src=https://user-images.githubusercontent.com/23247850/244174851-e1f0ee21-74a2-4d71-bb82-4c7745dc2b14.jpg width="900">
 </p>
 
 <p align="center">
-    <em> Conceptual figure showing a USGS gage rating curve (left) sampled at discrete flow recurrence intervals and the resulting adjusted SRC (right).<em>
+    <em> Figure 2: Conceptual figure showing a USGS gage rating curve (left) sampled at discrete flow recurrence intervals and the resulting adjusted SRC (right).<em>
 </p>
 
 ### Benchmark FIM Spatial Data
